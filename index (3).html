@@ -1,0 +1,990 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>مكتبة الهدى والنور للكتاب الديني | مصدر موثوق لطلب العلم والهدى</title>
+<meta name="description" content="مكتبة الهدى والنور للكتاب الديني: كتب التفسير والقرآن الكريم والحديث والعقيدة والفقه والسيرة بالدينار الجزائري، مع الطلب الخاص وتأكيد الطلبات عبر واتساب.">
+<meta name="theme-color" content="#0B4B43">
+<meta name="robots" content="index,follow"><meta name="referrer" content="strict-origin-when-cross-origin">
+<meta property="og:type" content="website"><meta property="og:locale" content="ar_DZ"><meta property="og:site_name" content="مكتبة الهدى والنور"><meta property="og:title" content="مكتبة الهدى والنور للكتاب الديني"><meta property="og:description" content="كتب التفسير والحديث والعقيدة والفقه والسيرة بالدينار الجزائري، توصيل لـ 58 ولاية.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&family=Amiri:wght@700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --g:#0B4B43;        /* Deep Forest Emerald */
+  --gd:#06322D;       /* Darker Emerald */
+  --gl:#16695E;       /* Medium Emerald */
+  --gold:#D8B36B;     /* Warm Royal Gold */
+  --gold-d:#A8812F;   /* Deep Gold */
+  --gold-l:#F4E3BC;   /* Soft Champagne Gold */
+  --cream:#FAF6EC;    /* Warm Parchment Cream */
+  --cream2:#F1E9D6;   /* Secondary Cream */
+  --card:#FFFFFF;
+  --tx:#18241F;
+  --mut:#5D6A63;
+  --bdr:rgba(20,69,47,.14);
+  --rad:16px;--pop:#A8412F;--sky:#16A5C8;
+}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;overflow-x:hidden}
+body{font-family:"Cairo",system-ui,sans-serif;background:var(--cream);color:var(--tx);min-height:100vh;display:flex;flex-direction:column;overflow-x:clip;line-height:1.7}
+main{flex:1}
+a{color:inherit;text-decoration:none}
+button,input,select,textarea{font:inherit;color:inherit}
+img{max-width:100%;display:block}
+.w{max-width:1260px;margin:auto;padding:0 20px}
+
+/* Islamic subtle geometric texture */
+.pat{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='84' height='84'%3E%3Cpath d='M42 4l10 22 22-10-10 22 22 10-22 10 10 22-22-10-10 22-10-22-22 10 10-22-22-10 22-10-10-22 22 10z' fill='none' stroke='%23EBB648' stroke-opacity='.15' stroke-width='1.2'/%3E%3C/svg%3E")}
+
+/* 1. Top Utility Bar (Matching Reference Design) */
+.topbar{background:var(--g);color:#fff;font-size:13px;font-weight:600;border-bottom:1px solid rgba(235,182,72,.28)}
+.topbar .in{max-width:1260px;margin:auto;padding:7px 20px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px}
+.topbar .grp{display:flex;align-items:center;gap:18px;flex-wrap:wrap}
+.topbar span,.topbar a{display:inline-flex;align-items:center;gap:6px;opacity:.95;transition:.2s}
+.topbar a:hover{color:var(--gold)}
+.topbar .sep{opacity:.35}
+
+/* 2. Main White Header with Logo, Search & Cart */
+header{position:sticky;top:0;z-index:60;background:#fff;box-shadow:0 4px 20px rgba(13,49,33,.08)}
+.hb{max-width:1260px;margin:auto;padding:12px 20px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.brand{display:flex;align-items:center;gap:14px;cursor:pointer;user-select:none;flex:none;transition:.25s}
+.brand:active{transform:scale(.98)}
+.brand-logo{width:64px;height:64px;object-fit:contain;filter:drop-shadow(0 4px 10px rgba(20,69,47,.16));flex:none}
+.brand-txt b{display:block;font-family:"Amiri",serif;font-size:26px;color:var(--g);line-height:1.15;font-weight:700}
+.brand-txt .sub-line{display:flex;align-items:center;gap:8px;margin-top:2px}
+.brand-txt .sub-line::before,.brand-txt .sub-line::after{content:"";height:1.5px;width:22px;background:linear-gradient(90deg,transparent,var(--gold-d),transparent)}
+.brand-txt small{font-size:13px;font-weight:800;color:#86661F}
+
+.h-search{flex:1;max-width:480px;display:flex;align-items:center;background:var(--cream);border:1.5px solid rgba(20,69,47,.18);border-radius:99px;padding:6px 16px;transition:.25s}
+.h-search:focus-within{border-color:var(--g);background:#fff;box-shadow:0 0 0 3px rgba(20,69,47,.1)}
+.h-search input{flex:1;background:none;border:0;outline:0;font-size:14px;padding:4px 8px;color:var(--tx)}
+.h-search button{background:none;border:0;color:var(--g);cursor:pointer;display:grid;place-items:center;padding:4px}
+
+.actions{display:flex;align-items:center;gap:14px;flex:none}
+.act-btn{position:relative;display:inline-flex;align-items:center;gap:8px;padding:8px 14px;border-radius:12px;font-size:14px;font-weight:700;color:var(--g);background:var(--cream);border:1px solid var(--bdr);cursor:pointer;transition:.25s}
+.act-btn:hover{background:var(--g);color:#fff;border-color:var(--g)}
+.badge{position:absolute;top:-6px;inset-inline-start:-6px;background:#B8503A;color:#fff;font-size:11px;font-weight:800;min-width:20px;height:20px;border-radius:99px;display:grid;place-items:center;padding:0 5px;box-shadow:0 2px 6px rgba(220,38,38,.4)}
+svg.i{width:19px;height:19px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;flex:none}
+
+/* 3. Green Navigation Bar with Gold Active Pill */
+.navbar{background:var(--g);border-top:1px solid rgba(235,182,72,.35);border-bottom:2px solid var(--gold-d)}
+.navbar .in{max-width:1260px;margin:auto;padding:0 20px;display:flex;align-items:center;gap:4px;overflow-x:auto;scrollbar-width:none}
+.navbar .in::-webkit-scrollbar{display:none}
+.navbar a{color:#fff;font-size:14px;font-weight:700;padding:11px 16px;white-space:nowrap;display:inline-flex;align-items:center;gap:6px;transition:.2s;border-radius:8px 8px 0 0}
+.navbar a:hover{color:var(--gold);background:rgba(255,255,255,.06)}
+.navbar a.on{background:var(--gold);color:var(--gd);font-weight:800;border-radius:10px;margin:4px 0;padding:7px 18px;box-shadow:0 3px 10px rgba(0,0,0,.18)}
+
+/* Buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:11px 24px;font-size:14px;font-weight:800;border-radius:12px;border:1.5px solid transparent;cursor:pointer;transition:.25s}
+.btn-gold{background:linear-gradient(135deg,var(--gold),var(--gold-d));color:var(--gd);box-shadow:0 8px 20px rgba(235,182,72,.35)}
+.btn-gold:hover{transform:translateY(-2px);box-shadow:0 12px 24px rgba(235,182,72,.45);filter:brightness(1.04)}
+.btn-green{background:linear-gradient(135deg,var(--gl),var(--g));color:#fff;box-shadow:0 8px 20px rgba(20,69,47,.25)}
+.btn-green:hover{transform:translateY(-2px);box-shadow:0 12px 24px rgba(20,69,47,.35)}
+.btn-out{background:#fff;border-color:rgba(20,69,47,.25);color:var(--g)}
+.btn-out:hover{background:var(--g);color:#fff;border-color:var(--g)}
+.btn:disabled{opacity:.45;cursor:not-allowed;transform:none}
+
+/* Hero Banner (Matching Reference Design Layout & Atmosphere) */
+.hero-wrap{max-width:1260px;margin:18px auto 0;padding:0 20px}
+.hero{background:radial-gradient(circle at 22% 45%,#1B7567 0%,#0B4B43 52%,#052A26 100%);color:#fff;border-radius:22px;position:relative;overflow:hidden;border:1.5px solid rgba(235,182,72,.45);box-shadow:0 18px 40px rgba(13,49,33,.2)}
+.hero::before{content:"";position:absolute;inset:0;background:radial-gradient(circle at 75% 25%,rgba(235,182,72,.22),transparent 55%),radial-gradient(circle at 18% 55%,rgba(221,174,91,.22),transparent 45%);pointer-events:none}
+.hg{position:relative;display:grid;grid-template-columns:1.1fr .9fr;gap:32px;align-items:center;padding:44px 48px}
+.hero-content{text-align:center;z-index:2}
+.hero-content h1{font-family:"Amiri",serif;font-size:clamp(34px,4.8vw,54px);color:var(--gold);line-height:1.2;text-shadow:0 4px 16px rgba(0,0,0,.35)}
+.hero-content .h-sub{display:inline-flex;align-items:center;gap:12px;font-size:clamp(18px,2.2vw,24px);font-weight:800;color:#fff;margin-top:4px}
+.hero-content .h-sub::before,.hero-content .h-sub::after{content:"";height:2px;width:44px;background:linear-gradient(90deg,transparent,var(--gold),transparent)}
+.hero-badge{display:inline-block;margin:16px auto 14px;background:var(--cream);color:var(--gd);font-weight:800;font-size:16px;padding:8px 28px;border-radius:99px;border:2px solid var(--gold);box-shadow:0 6px 18px rgba(0,0,0,.22)}
+.hero-checks{display:flex;justify-content:center;gap:18px;flex-wrap:wrap;font-size:13px;font-weight:700;color:#F3EFE6;margin-bottom:22px}
+.hero-checks span{display:inline-flex;align-items:center;gap:6px}
+.hero-checks i{width:18px;height:18px;border-radius:50%;background:var(--gold);color:var(--gd);font-style:normal;font-weight:900;display:grid;place-items:center;font-size:11px}
+.hero-cta-row{display:flex;justify-content:center;align-items:center;gap:14px;flex-wrap:wrap}
+.hero-cta-row::before,.hero-cta-row::after{content:"◆";color:var(--gold);font-size:10px;opacity:.8}
+
+/* Hero Visual Showcase */
+.hero-visual{position:relative;display:flex;align-items:center;justify-content:center;min-height:300px;z-index:2}
+.mosque-bg{position:absolute;inset:-10px;opacity:.22;pointer-events:none;display:grid;place-items:center}
+.stack{position:relative;width:100%;height:310px;display:flex;align-items:center;justify-content:center}
+.stack .cv{position:absolute;width:168px;transition:.45s ease;border:1.5px solid rgba(235,182,72,.75)}
+.stack .cv:hover{transform:translateY(-12px) scale(1.05)!important;z-index:12!important}
+
+/* 4 Trust Features Strip (Matching Reference Design) */
+.trust-strip{max-width:1260px;margin:18px auto 0;padding:0 20px}
+.trust-box{background:#fff;border:1px solid var(--bdr);border-radius:16px;display:grid;grid-template-columns:repeat(4,1fr);box-shadow:0 6px 20px rgba(13,49,33,.04);overflow:hidden}
+.trust-item{display:flex;align-items:center;justify-content:center;gap:14px;padding:18px 16px;border-inline-end:1px solid var(--bdr)}
+.trust-item:last-child{border-inline-end:0}
+.trust-ic{width:44px;height:44px;border-radius:12px;background:rgba(20,69,47,.07);color:var(--g);display:grid;place-items:center;flex:none}
+.trust-ic svg{width:24px;height:24px;stroke:var(--g);fill:none;stroke-width:1.9}
+.trust-item b{display:block;font-size:15px;font-weight:800;color:var(--g)}
+.trust-item small{display:block;font-size:12px;color:var(--mut)}
+
+/* Ornamental Section Title (Matching "أقسام المكتبة" Pill Banner) */
+.sec{padding:48px 0}
+.alt{background:var(--cream2)}
+.sh-orn{display:flex;align-items:center;justify-content:center;gap:16px;margin-bottom:32px;text-align:center}
+.sh-orn .line{flex:1;max-width:160px;height:1.5px;background:linear-gradient(90deg,transparent,var(--gold-d),transparent)}
+.sh-orn .pill-title{background:var(--g);color:#fff;font-family:"Amiri",serif;font-size:26px;font-weight:700;padding:8px 36px;border-radius:99px;border:1.5px solid var(--gold);box-shadow:0 6px 16px rgba(20,69,47,.18)}
+.sh{margin-bottom:28px}
+.k{font-size:12px;font-weight:800;color:#86661F;letter-spacing:.08em}
+h2.t{font-family:"Amiri",serif;font-size:clamp(28px,4vw,38px);color:var(--g);margin-top:2px}
+.rule{height:3.5px;width:64px;border-radius:99px;background:linear-gradient(90deg,var(--gold),var(--g));margin-top:8px}
+
+/* Category Cards (Matching Reference Cards with Dark Green Bottom Pill) */
+.cats{display:grid;grid-template-columns:repeat(6,1fr);gap:16px}
+.cat-card{background:#fff;border-radius:16px;overflow:hidden;border:1px solid var(--bdr);box-shadow:0 8px 20px rgba(13,49,33,.06);transition:.3s;display:flex;flex-direction:column;position:relative}
+.cat-card:hover{transform:translateY(-6px);box-shadow:0 16px 32px rgba(20,69,47,.16);border-color:var(--gold)}
+.cat-art{height:132px;position:relative;display:grid;place-items:center;overflow:hidden}
+.cat-art svg{width:64px;height:64px;opacity:.92;transition:.35s}
+.cat-card:hover .cat-art svg{transform:scale(1.08)}
+.cat-pill{background:var(--g);color:#fff;text-align:center;padding:10px 8px;font-size:14px;font-weight:800;border-top:2px solid var(--gold);transition:.25s}
+.cat-card:hover .cat-pill{background:var(--gd);color:var(--gold)}
+.cat-cnt{position:absolute;top:8px;inset-inline-start:8px;background:rgba(255,255,255,.92);color:var(--g);font-size:11px;font-weight:800;padding:2px 8px;border-radius:99px}
+
+/* Book Covers & Product Grid */
+.cv{position:relative;aspect-ratio:3/4;overflow:hidden;border-radius:12px;box-shadow:0 12px 26px -8px rgba(13,49,33,.32);color:#fff;background:var(--g)}
+.cv img.cov-img{width:100%;height:100%;object-fit:cover}
+.cv:before{content:"";position:absolute;inset:9px;border:1px solid rgba(235,182,72,.75);border-radius:8px;z-index:2;pointer-events:none}
+.cv .pat{position:absolute;inset:0;opacity:.85}
+.cv .in{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:space-between;align-items:center;text-align:center;padding:18px;z-index:3}
+.cv h3{font-family:"Amiri",serif;font-size:19px;line-height:1.35}
+.cv p{font-size:12px;color:var(--gold-l);font-weight:700}
+.cv .sp{position:absolute;inset-block:0;inset-inline-start:0;width:8px;background:rgba(0,0,0,.24);z-index:4}
+
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:22px 18px}
+.card{background:#fff;border-radius:var(--rad);padding:14px;border:1px solid var(--bdr);box-shadow:0 6px 20px rgba(13,49,33,.04);transition:.3s;display:flex;flex-direction:column}
+.card:hover{transform:translateY(-6px);box-shadow:0 16px 34px rgba(20,69,47,.13);border-color:var(--gold)}
+.card .m{display:flex;justify-content:space-between;align-items:flex-start;gap:10px;margin-top:14px;flex:1}
+.card small{font-size:11px;font-weight:800;color:#86661F}
+.card a.n{display:block;font-weight:800;margin-top:2px;line-height:1.4;font-size:16px;color:var(--tx)}
+.card a.n:hover{color:var(--g)}
+.card .au{font-size:13px;color:var(--mut);margin-top:2px}
+.card .pr{font-weight:800;color:var(--g);font-size:14px;white-space:nowrap;background:rgba(20,69,47,.08);padding:5px 10px;border-radius:10px;border:1px solid rgba(20,69,47,.12)}
+.card .btn{width:100%;margin-top:14px;padding:10px}
+.off{filter:grayscale(.65)}
+
+.au-l{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:14px}
+.au-l a{display:flex;justify-content:space-between;align-items:center;padding:15px 20px;background:#fff;border-radius:14px;border:1px solid var(--bdr);transition:.25s;box-shadow:0 4px 12px rgba(0,0,0,.02)}
+.au-l a:hover{border-color:var(--gold);transform:translateX(-4px);box-shadow:0 8px 20px rgba(20,69,47,.1)}
+.au-l b{font-size:16px;color:var(--g)}
+.au-l span{font-size:12px;background:var(--cream2);padding:4px 12px;border-radius:99px;font-weight:800;color:var(--g)}
+
+.cta{background:linear-gradient(125deg,var(--gd),var(--g));color:#fff;padding:56px 0;border-radius:24px;margin:20px auto;max-width:1220px;border:1.5px solid rgba(235,182,72,.45)}
+.cta .in{display:grid;grid-template-columns:1.4fr 1fr;gap:32px;align-items:center;padding:0 36px}
+.cta h2{font-family:"Amiri",serif;font-size:clamp(28px,4vw,38px);line-height:1.35;margin-top:6px;color:var(--gold)}
+.cta p{margin-top:10px;opacity:.92;max-width:540px}
+
+.mis{display:grid;grid-template-columns:1fr 1.4fr;gap:40px;padding:64px 20px}
+.mis h2{font-family:"Amiri",serif;font-size:clamp(28px,4vw,40px);line-height:1.35;color:var(--g);margin-top:6px}
+.mis p{line-height:2;color:var(--mut);margin-bottom:16px}
+.mis p:first-child{font-size:19px;color:var(--tx);font-weight:700}
+
+.tm{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px}
+.tm figure{background:#fff;border-radius:var(--rad);border-top:4px solid var(--gold);padding:24px;box-shadow:0 8px 24px rgba(0,0,0,.04)}
+.tm blockquote{line-height:1.9;color:var(--tx)}
+.tm figcaption{margin-top:14px;font-size:14px;font-weight:800;color:var(--g)}
+
+/* Footer */
+footer{background:var(--gd);color:rgba(250,247,240,.92);margin-top:48px;border-top:3px solid var(--gold-d)}
+.ft{display:grid;grid-template-columns:1.3fr 1fr .8fr;gap:36px;padding:48px 20px;max-width:1260px;margin:auto;font-size:14px}
+.ft-brand{display:flex;align-items:center;gap:14px;margin-bottom:12px}
+.ft-brand img{width:64px;height:64px;object-fit:contain;background:#fff;border-radius:50%;padding:4px;border:2px solid var(--gold)}
+.ft h4{font-family:"Amiri",serif;color:var(--gold);font-size:24px}
+.ft p{opacity:.88;max-width:380px}
+.ft li{list-style:none;display:flex;gap:12px;align-items:center;margin-bottom:12px}
+.ft svg{color:var(--gold);width:18px;height:18px}
+.ft .so{display:flex;gap:12px;justify-content:flex-end;align-items:center}
+.ft .so a{border:1px solid rgba(235,182,72,.55);border-radius:12px;padding:12px;display:grid;transition:.25s}
+.ft .so a:hover{background:var(--gold);color:var(--gd);border-color:var(--gold)}
+.cp{border-top:1px solid rgba(255,255,255,.12);text-align:center;padding:16px;font-size:13px;opacity:.82}
+
+/* Sub-pages */
+.pg{padding:44px 20px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.chip{padding:8px 16px;font-size:13px;font-weight:700;border:1px solid rgba(20,69,47,.2);border-radius:99px;background:#fff;cursor:pointer;transition:.2s}
+.chip:hover{border-color:var(--g);color:var(--g)}
+.chip.on{background:var(--g);color:#fff;border-color:var(--g)}
+.bar{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;margin-top:14px;align-items:center}
+select,.fld,.big{width:100%;background:#fff;border:1.5px solid rgba(20,69,47,.18);border-radius:12px;padding:12px 15px;outline:0;transition:.2s}
+select:focus,.fld:focus,.big:focus{border-color:var(--g);box-shadow:0 0 0 3px rgba(20,69,47,.12)}
+.bar select{width:auto}
+.fld{margin-bottom:14px}
+
+.det{display:grid;grid-template-columns:.8fr 1.2fr;gap:44px;margin-top:24px;background:#fff;padding:32px;border-radius:24px;box-shadow:0 12px 32px rgba(0,0,0,.04);border:1px solid var(--bdr)}
+.det .cv{max-width:340px;width:100%;margin:auto}
+.det h1{font-family:"Amiri",serif;font-size:clamp(30px,4vw,42px);color:var(--g);margin-top:6px}
+.price{font-size:32px;font-weight:800;color:var(--g);margin:14px 0 6px}
+dl{margin:22px 0;border-block:1px solid rgba(27,36,31,.1);font-size:14px}
+dl div{display:flex;justify-content:space-between;padding:11px 0;border-bottom:1px solid rgba(27,36,31,.06)}
+dl div:last-child{border:0}dt{color:var(--mut)}dd{font-weight:700}
+
+.cart{display:grid;grid-template-columns:1.5fr 1fr;gap:36px}
+.li{display:flex;gap:18px;padding:18px;background:#fff;border-radius:16px;margin-bottom:14px;border:1px solid var(--bdr)}
+.li .cv{width:76px;flex:none}.li .cv h3,.li .cv p,.li .cv svg{display:none}
+.q{display:inline-flex;border:1px solid rgba(20,69,47,.22);border-radius:10px;align-items:center;overflow:hidden}
+.q button{background:none;border:0;padding:6px 12px;cursor:pointer;font-weight:800}.q button:hover{background:var(--cream2)}
+.q span{width:32px;text-align:center;font-size:14px;font-weight:700}
+.sum{background:linear-gradient(160deg,var(--g),var(--gd));color:#fff;padding:28px;border-radius:22px;height:fit-content;box-shadow:0 16px 36px rgba(13,49,33,.22);border:1.5px solid rgba(235,182,72,.4)}
+.sum .r{display:flex;justify-content:space-between;padding:12px 0;border-bottom:1px solid rgba(255,255,255,.15);font-size:14px}
+.sum .tt{font-size:19px;font-weight:800;border:0}.sum .tt b{color:var(--gold)}
+.sum .fld,.sum select.fld{border-color:rgba(255,255,255,.3);color:#fff;background:rgba(255,255,255,.12)}
+.sum .fld::placeholder{color:rgba(255,255,255,.75)}.sum select.fld option{color:var(--tx);background:#fff}
+
+.rq{display:grid;grid-template-columns:1fr 1.2fr;gap:44px}
+.rq form,.adm-box{background:#fff;padding:28px;border-radius:20px;border:1px solid var(--bdr);box-shadow:0 10px 28px rgba(0,0,0,.04)}
+.adm-box{margin-top:22px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.adm-item{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:12px 0;border-bottom:1px solid rgba(27,36,31,.08);font-size:14px}
+
+.modal{position:fixed;inset:0;background:rgba(13,49,33,.68);backdrop-filter:blur(6px);display:none;place-items:center;z-index:100;padding:20px}
+.modal.open{display:grid}
+.mbox{background:#fff;border-radius:22px;padding:30px;max-width:380px;width:100%;text-align:center;box-shadow:0 24px 60px rgba(0,0,0,.28);border:2px solid var(--gold)}
+.mbox h3{font-family:"Amiri",serif;font-size:26px;color:var(--g);margin-bottom:8px}
+.mbox p{font-size:14px;color:var(--mut);margin-bottom:20px}
+
+.toast{position:fixed;bottom:24px;inset-inline-start:50%;transform:translateX(50%) translateY(90px);background:var(--gd);color:#fff;padding:12px 24px;border-radius:99px;font-size:14px;font-weight:700;transition:.35s;z-index:110;border:1.5px solid var(--gold);box-shadow:0 10px 28px rgba(0,0,0,.25)}
+.toast.s{transform:translateX(50%) translateY(0)}
+
+@media(max-width:1024px){
+  .cats{grid-template-columns:repeat(3,1fr)}
+  .trust-box{grid-template-columns:repeat(2,1fr)}
+  .trust-item:nth-child(2){border-inline-end:0}
+  .trust-item:nth-child(1),.trust-item:nth-child(2){border-bottom:1px solid var(--bdr)}
+}
+
+@media(max-width:860px){
+  .hb{flex-wrap:wrap;gap:12px}
+  .h-search{order:3;flex:1 1 100%;max-width:none}
+  .brand-logo{width:52px;height:52px}
+  .brand-txt b{font-size:21px}
+  .hg,.det,.cart,.rq,.mis,.cta .in{grid-template-columns:1fr}
+  .hg{padding:32px 20px}
+  .hero-visual{display:none}
+  .cats{grid-template-columns:repeat(2,1fr)}
+  .grid{grid-template-columns:repeat(2,1fr);gap:14px 12px}
+  .ft{grid-template-columns:1fr}
+  .ft .so{justify-content:flex-start}
+  .two{grid-template-columns:1fr}
+  .cta{margin:12px;padding:36px 16px}
+  .cta .in{padding:0 12px}
+}
+
+[hidden]{display:none!important}
+:focus-visible{outline:3px solid var(--gold-d);outline-offset:2px}
+.skip{position:absolute;top:-60px;inset-inline-start:10px;background:var(--g);color:#fff;padding:10px 16px;border-radius:10px;z-index:200}.skip:focus{top:10px}
+.card{position:relative}
+.heart{position:absolute;top:22px;inset-inline-end:22px;z-index:5;width:36px;height:36px;border-radius:50%;border:1px solid var(--bdr);background:rgba(255,255,255,.95);color:#B8B8B8;font-size:18px;cursor:pointer;line-height:1;transition:.2s}
+.heart:hover{transform:scale(1.1)}.heart.on{color:#DC2626}
+.disc{position:absolute;top:22px;inset-inline-start:22px;z-index:5;background:#DC2626;color:#fff;font-size:12px;font-weight:800;padding:2px 9px;border-radius:99px}
+.pr s{display:block;font-size:11px;font-weight:600;color:var(--mut);margin-top:2px}
+.q button:disabled{opacity:.35;cursor:not-allowed}
+.crumb{font-size:13px;color:var(--mut);display:flex;gap:8px;flex-wrap:wrap}.crumb a{color:var(--g);font-weight:700}
+.fl{max-width:1260px;margin:auto;padding:0 20px 22px;display:flex;flex-wrap:wrap;gap:8px 22px;font-size:13px}
+.fl a:hover{color:var(--gold)}.legal{max-width:1260px;margin:auto;padding:0 20px 18px;font-size:12px;opacity:.75}
+.wa-fab{position:fixed;bottom:20px;inset-inline-end:20px;width:56px;height:56px;border-radius:50%;background:#25D366;color:#fff;display:grid;place-items:center;box-shadow:0 8px 22px rgba(0,0,0,.3);z-index:90;transition:.2s}
+.wa-fab:hover{transform:scale(1.08)}.wa-fab svg{width:28px;height:28px}
+.totop{position:fixed;bottom:88px;inset-inline-end:26px;width:42px;height:42px;border-radius:50%;border:1.5px solid var(--gold);background:var(--g);color:#fff;font-size:18px;cursor:pointer;z-index:90}
+.info{background:#fff;border:1px solid var(--bdr);border-radius:20px;padding:28px;line-height:2;max-width:820px}
+.info h3{color:var(--g);font-family:"Amiri",serif;font-size:22px;margin:16px 0 4px}.info ul{padding-inline-start:22px}
+details{background:#fff;border:1px solid var(--bdr);border-radius:12px;padding:12px 16px;margin-bottom:10px}summary{cursor:pointer;font-weight:800;color:var(--g)}details p{margin-top:8px;color:var(--mut)}
+.note{background:#FFF8E5;border:1px solid var(--gold);border-radius:12px;padding:12px 16px;font-size:13px;line-height:1.9}
+@media(max-width:560px){.act-btn span:not(.badge){display:none}.act-btn{padding:9px 11px}.topbar .grp:first-child{display:none}.topbar .in{justify-content:center}.hero-cta-row::before,.hero-cta-row::after{display:none}.trust-box{grid-template-columns:1fr}.trust-item{border-inline-end:0;border-bottom:1px solid var(--bdr)}.card{padding:10px}.card .m{flex-direction:column}.sh-orn .pill-title{font-size:20px;padding:6px 20px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+
+@keyframes flt{0%,100%{translate:0 0}50%{translate:0 -10px}}
+@keyframes pls{0%{box-shadow:0 0 0 0 rgba(37,211,102,.55)}100%{box-shadow:0 0 0 18px rgba(37,211,102,0)}}
+@keyframes rise{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+.stack .cv:nth-child(1){animation:flt 4s ease-in-out infinite}.stack .cv:nth-child(2){animation:flt 5s ease-in-out .6s infinite}.stack .cv:nth-child(3){animation:flt 4.5s ease-in-out 1.2s infinite}
+.wa-fab{animation:pls 2s infinite}
+main>*{animation:rise .5s ease both}
+.cat-card:nth-child(6n+1) .cat-pill{background:#8A6A24}.cat-card:nth-child(6n+2) .cat-pill{background:#0B4B43}.cat-card:nth-child(6n+3) .cat-pill{background:#8E3B2C}.cat-card:nth-child(6n+4) .cat-pill{background:#1D5F7A}.cat-card:nth-child(6n+5) .cat-pill{background:#47427A}.cat-card:nth-child(6n+6) .cat-pill{background:#5E7A2E}
+.cat-card:hover .cat-pill{filter:brightness(1.1);color:#fff}
+.btn-gold{background:linear-gradient(135deg,#E4C27F,#B98B2E);color:#2B1B00}
+.topbar{background:#06322D}
+.navbar{background:linear-gradient(180deg,#0B4B43,#08403A)}
+.alt{background:#F1E9D6}
+.card .pr{background:#F7EFDD;color:#0B4B43;border-color:#E3CF9F}
+.card:hover{border-color:var(--pop)}
+.heart.on{color:var(--pop)}
+
+.hero{box-shadow:0 22px 50px rgba(6,50,45,.28),inset 0 0 0 1px rgba(216,179,107,.25)}
+.card,.cat-card,.trust-box,.li,.info{border-color:rgba(11,75,67,.1)}
+.card:hover,.cat-card:hover{box-shadow:0 18px 38px rgba(6,50,45,.16)}
+h2.t,.brand-txt b,.det h1{letter-spacing:.2px}
+main,[id]{scroll-margin-top:130px}
+</style>
+</head>
+<body>
+<a class="skip" href="#app" onclick="document.getElementById('app').focus()">تخطي إلى المحتوى</a>
+<noscript><p style="padding:20px;text-align:center">يلزم تفعيل جافاسكربت لعرض المتجر.</p></noscript>
+
+<!-- Top Utility Strip -->
+<div class="topbar">
+  <div class="in">
+    <div class="grp">
+      <span>👋 مرحباً بكم في مكتبة الهدى والنور</span>
+    </div>
+    <div class="grp">
+      <span>🚚 الشحن لجميع الولايات (58 ولاية)</span>
+      <span class="sep">|</span>
+      <a href="#/request">🎧 الدعم المباشر والطلب الخاص</a>
+    </div>
+  </div>
+</div>
+
+<!-- Main Header -->
+<header>
+  <div class="hb">
+    <div class="brand" id="logoTrigger" title="مكتبة الهدى والنور للكتاب الديني">
+      <img class="brand-logo" data-logo width="64" height="64" alt="شعار مكتبة الهدى والنور للكتاب الديني">
+      <div class="brand-txt">
+        <b>مكتبة الهدى والنور</b>
+        <div class="sub-line"><small>للكتاب الديني</small></div>
+      </div>
+    </div>
+
+    <form class="h-search" role="search" onsubmit="event.preventDefault();location.hash='#/catalogue?q='+encodeURIComponent(this.q.value)">
+      <button type="submit" aria-label="بحث"><svg class="i" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></button>
+      <input name="q" aria-label="ابحث عن كتاب" placeholder="ابحث عن كتاب أو مؤلف...">
+    </form>
+
+    <div class="actions">
+      <a class="act-btn" href="#/catalogue" aria-label="الفهرس">
+        <svg class="i" viewBox="0 0 24 24"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20V3H6.5A2.5 2.5 0 0 0 4 5.5z"/><path d="M4 19.5A2.5 2.5 0 0 0 6.5 22H20v-5"/></svg>
+        <span>الفهرس</span>
+      </a>
+      <a class="act-btn" href="#/wishlist" aria-label="المفضلة"><svg class="i" viewBox="0 0 24 24"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1-1.1a5.5 5.5 0 0 0-7.8 7.8l1 1.1L12 21l7.8-7.5 1-1.1a5.5 5.5 0 0 0 0-7.8z"/></svg><span>المفضلة</span><span class="badge" id="wcnt" hidden>0</span></a>
+      <a class="act-btn" href="#/cart" aria-label="سلة المشتريات">
+        <svg class="i" viewBox="0 0 24 24"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></svg>
+        <span>سلة المشتريات</span>
+        <span class="badge" id="cnt" hidden>0</span>
+      </a>
+    </div>
+  </div>
+
+  </header>
+<nav class="navbar" aria-label="التنقل الرئيسي"><div class="in" id="navIn"></div></nav>
+
+<main id="app" tabindex="-1"></main>
+
+<footer>
+  <div class="ft">
+    <div>
+      <div class="ft-brand">
+        <img data-logo width="64" height="64" alt="شعار مكتبة الهدى والنور">
+        <h4 id="fn"></h4>
+      </div>
+      <p>نختار الكتاب الديني الأصيل بعناية، ونوصله إلى طالب العلم بأمانة ووضوح في جميع الولايات الـ 58.</p>
+    </div>
+    <ul>
+      <li><svg class="i" viewBox="0 0 24 24"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg><span dir="ltr" id="fp"></span></li>
+      <li><svg class="i" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg><span id="fe"></span></li>
+      <li><svg class="i" viewBox="0 0 24 24"><path d="M21 11.5a8.4 8.4 0 0 1-12.4 7.4L3 21l1.9-5.4A8.4 8.4 0 1 1 21 11.5z"/></svg>واتساب: <span dir="ltr" id="fw"></span></li>
+    </ul>
+    <div class="so">
+      <a id="ig" target="_blank" rel="noopener" aria-label="إنستغرام"><svg class="i" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17.5 6.5h.01"/></svg></a>
+      <a id="fb" target="_blank" rel="noopener" aria-label="فيسبوك"><svg class="i" viewBox="0 0 24 24"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg></a>
+    </div>
+  </div>
+  <div class="fl" id="fl"></div><div class="legal" id="legal"></div>
+  <div class="cp" id="cr"></div>
+</footer>
+
+<div class="modal" id="pinModal" role="dialog" aria-modal="true" aria-label="دخول المسؤول">
+  <div class="mbox">
+    <h3>دخول المسؤول</h3>
+    <p>أدخل كلمة السر الخاصة بإدارة المكتبة</p>
+    <form onsubmit="event.preventDefault();checkPin()">
+      <input class="fld" id="pinInput" type="password" inputmode="numeric" placeholder="كلمة السر" style="text-align:center;font-size:20px;letter-spacing:.25em">
+      <div style="display:flex;gap:10px">
+        <button class="btn btn-green" style="flex:1" type="submit">دخول</button>
+        <button class="btn btn-out" type="button" onclick="closePinModal()">إلغاء</button>
+      </div>
+    </form>
+  </div>
+</div>
+
+<a class="wa-fab" id="waFab" target="_blank" rel="noopener" aria-label="تواصل معنا عبر واتساب"><svg class="i" viewBox="0 0 24 24"><path d="M21 11.5a8.4 8.4 0 0 1-12.4 7.4L3 21l1.9-5.4A8.4 8.4 0 1 1 21 11.5z"/></svg></a>
+<button class="totop" id="totop" aria-label="العودة للأعلى" hidden>↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+const STORE={
+  name:'مكتبة الهدى والنور',
+  whatsapp:'213559771947',
+  phone:'0559771947',
+  email:'contact@huda-nour.dz',
+  instagram:'https://instagram.com',
+  facebook:'https://facebook.com',
+  adminPin:'2026', // غيّره! ظاهر لأي شخص يفتح كود الصفحة
+  address:'', rc:'', nif:'', hours:'',  // بيانات البائع (يُلزم القانون 18-05 بعرضها): العنوان، السجل التجاري، NIF
+  eta:'2 إلى 5 أيام عمل', returnDays:3
+};
+const BOOKS_VERSION='1'; // ارفعه (2، 3...) كلما غيّرت DEFAULT_BOOKS حتى تُلغى النسخ القديمة المحفوظة في المتصفح
+const SHIP={north:[400,700],south:[800,1200],free:0}; // [مكتب التوصيل، المنزل] بالدينار — أمثلة عدّلها بأسعار شركتك. free = حد الشحن المجاني (0 = معطّل)
+const SOUTH=['01','07','08','11','30','32','33','37','39','45','47','49','50','51','52','53','54','55','56','57','58'];
+const SHIP_BY={}; // تعريفة خاصة بولاية: {'16':[400,600],'31':[450,650]} = [مكتب، منزل] برمز الولاية
+const SHOW_TESTI=false; // فعّلها فقط بعد وضع آراء حقيقية لعملائك في TESTI
+const DEFAULT_ICONS={'التفسير وعلوم القرآن':'📖','الحديث الشريف':'📜','العقيدة':'🕌','الفقه والأصول':'⚖️','السيرة والتاريخ':'🌙','الرقائق والتزكية':'🌿'};
+const LOGO='data:image/webp;base64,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';
+const DEFAULT_CATS=['التفسير وعلوم القرآن','الحديث الشريف','العقيدة','الفقه والأصول','السيرة والتاريخ','الرقائق والتزكية'];
+let CATS=[...DEFAULT_CATS];let CAT_ICON={...DEFAULT_ICONS};
+const WILAYAS=['01 أدرار','02 الشلف','03 الأغواط','04 أم البواقي','05 باتنة','06 بجاية','07 بسكرة','08 بشار','09 البليدة','10 البويرة','11 تمنراست','12 تبسة','13 تلمسان','14 تيارت','15 تيزي وزو','16 الجزائر','17 الجلفة','18 جيجل','19 سطيف','20 سعيدة','21 سكيكدة','22 سيدي بلعباس','23 عنابة','24 قالمة','25 قسنطينة','26 المدية','27 مستغانم','28 المسيلة','29 معسكر','30 ورقلة','31 وهران','32 البيض','33 إليزي','34 برج بوعريريج','35 بومرداس','36 الطارف','37 تندوف','38 تيسمسيلت','39 الوادي','40 خنشلة','41 سوق أهراس','42 تيبازة','43 ميلة','44 عين الدفلى','45 النعامة','46 عين تموشنت','47 غرداية','48 غيليزان','49 تيميمون','50 برج باجي مختار','51 أولاد جلال','52 بني عباس','53 إن صالح','54 إن قزام','55 تقرت','56 جانت','57 المغير','58 المنيعة'];
+const DEFAULT_BOOKS=[
+{id:'riyad-salihin',title:'رياض الصالحين',author:'الإمام النووي',publisher:'دار ابن كثير',price:1800,cat:CATS[1],stock:24,added:'2026-11-20',best:1,pages:640,hue:'#0B4B43',img:'',desc:'مختارات جامعة من الأحاديث النبوية مرتبة في أبواب الأخلاق والآداب والعبادات، من أشهر ما صُنّف في بابه.'},
+{id:'arbaeen',title:'الأربعون النووية',author:'الإمام النووي',publisher:'دار المنهاج',price:700,cat:CATS[1],stock:40,added:'2026-10-02',best:1,pages:96,hue:'#A8812F',img:'',desc:'اثنان وأربعون حديثاً من جوامع الكلم، وتُعدّ مدخلاً أساسياً لكل طالب علم.'},
+{id:'adhkar',title:'الأذكار',author:'الإمام النووي',publisher:'دار الفكر',price:1200,cat:CATS[5],stock:31,added:'2026-09-14',pages:320,hue:'#1D5F7A',img:'',desc:'أذكار اليوم والليلة وما يُقال في المناسبات، مع تخريج الأحاديث وشرح الألفاظ.'},
+{id:'tafsir-ibn-kathir',title:'تفسير القرآن العظيم',author:'الحافظ ابن كثير',publisher:'دار طيبة',price:9500,cat:CATS[0],stock:6,added:'2026-12-01',best:1,pages:2400,hue:'#0B4B43',img:'',desc:'من أجلّ التفاسير بالمأثور، يجمع بين الآثار والتحقيق في طبعة فاخرة مجلّدة.'},
+{id:'tafsir-saadi',title:'تيسير الكريم الرحمن',author:'عبد الرحمن السعدي',publisher:'مؤسسة الرسالة',price:3800,cat:CATS[0],stock:0,added:'2026-08-18',pages:1100,hue:'#8E3B2C',img:'',desc:'تفسير ميسّر العبارة، يعتني بالفوائد والهدايات، وصالح للقراءة اليومية.'},
+{id:'zad-maad',title:'زاد المعاد في هدي خير العباد',author:'ابن قيم الجوزية',publisher:'مؤسسة الرسالة',price:6200,cat:CATS[4],stock:9,added:'2026-11-05',best:1,pages:2000,hue:'#47427A',img:'',desc:'سيرة وفقه وطب نبوي في موسوعة جامعة تُبرز هديه صلى الله عليه وسلم في أحواله كلها.'},
+{id:'madarij',title:'مدارج السالكين',author:'ابن قيم الجوزية',publisher:'دار الكتاب العربي',price:4800,cat:CATS[5],stock:12,added:'2026-07-22',pages:1500,hue:'#1D5F7A',img:'',desc:'شرح منازل السائرين بين إياك نعبد وإياك نستعين، في السلوك وأعمال القلوب.'},
+{id:'daa-dawaa',title:'الداء والدواء',author:'ابن قيم الجوزية',publisher:'دار عالم الفوائد',price:1500,cat:CATS[5],stock:18,added:'2026-12-04',pages:400,hue:'#A8812F',img:'',desc:'رسالة في أثر الذنوب والمعاصي وسبل التوبة والعلاج، بأسلوب بليغ مؤثر.'},
+{id:'tawhid',title:'كتاب التوحيد',author:'محمد بن عبد الوهاب',publisher:'دار الإمام مالك',price:650,cat:CATS[2],stock:50,added:'2026-06-10',pages:112,hue:'#0B4B43',img:'',desc:'متن مختصر في تحقيق التوحيد وبيان أنواعه، يُدرَّس في حلقات العلم الأولى.'},
+{id:'raheeq',title:'الرحيق المختوم',author:'صفي الرحمن المباركفوري',publisher:'دار الوفاء',price:2200,cat:CATS[4],stock:22,added:'2026-10-28',best:1,pages:520,hue:'#8E3B2C',img:'',desc:'بحث في السيرة النبوية حاز الجائزة الأولى في مسابقة رابطة العالم الإسلامي للسيرة النبوية.'},
+{id:'qasas',title:'قصص الأنبياء',author:'الحافظ ابن كثير',publisher:'دار الصحابة',price:2000,cat:CATS[4],stock:14,added:'2026-12-06',pages:600,hue:'#47427A',img:'',desc:'قصص الأنبياء من آدم إلى عيسى عليهم السلام، مستخلصة من تاريخه الكبير.'},
+{id:'umdat',title:'عمدة الأحكام',author:'عبد الغني المقدسي',publisher:'دار البشائر',price:900,cat:CATS[3],stock:0,added:'2026-05-30',pages:280,hue:'#1D5F7A',img:'',desc:'أحاديث الأحكام المتفق عليها بين الشيخين، مرتبة على أبواب الفقه.'}];
+const TESTI=[['عبد الرحمن، قسنطينة','وصلتني الطبعة كما وُصفت تماماً، والتواصل عبر واتساب كان سريعاً ومهذباً.'],['أم يوسف، وهران','طلبتُ كتاباً لم أجده في أي مكتبة، وتوفّر لي خلال أيام قليلة.'],['الأستاذ مصطفى، سطيف','اخترتُ منها مجموعة كتب لطلبة حلقتي، والتنظيم والأسعار واضحة.']];
+
+const $=s=>document.querySelector(s),app=$('#app');
+const dzd=n=>Number(n||0).toLocaleString('ar-DZ')+' د.ج';
+const wa=t=>`https://wa.me/${STORE.whatsapp}?text=${encodeURIComponent(t)}`;
+const norm=s=>String(s||'').replace(/[ً-ْـ]/g,'').replace(/[إأآ]/g,'ا').replace(/ى/g,'ي').replace(/ة/g,'ه').toLowerCase().trim();
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const validPhone=p=>/^(0|\+?213)?[567]\d{8}$/.test(p.replace(/\s+/g,''));
+const book='<svg class="i" viewBox="0 0 24 24" style="color:#EBB648;width:24px;height:24px"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20V3H6.5A2.5 2.5 0 0 0 4 5.5z"/><path d="M4 19.5A2.5 2.5 0 0 0 6.5 22H20v-5"/></svg>';
+const wasvg='<svg class="i" viewBox="0 0 24 24"><path d="M21 11.5a8.4 8.4 0 0 1-12.4 7.4L3 21l1.9-5.4A8.4 8.4 0 1 1 21 11.5z"/></svg>';
+
+function toast(t){const e=$('#toast');if(!e)return;e.textContent=t;e.classList.add('s');clearTimeout(toast.t);toast.t=setTimeout(()=>e.classList.remove('s'),2400)}
+
+function safeGet(k){try{return localStorage.getItem(k)}catch(e){return null}}
+function safeSet(k,v){try{localStorage.setItem(k,v);return true}catch(e){return false}}
+function safeSessionGet(k){try{return sessionStorage.getItem(k)}catch(e){return null}}
+function safeSessionSet(k,v){try{sessionStorage.setItem(k,v)}catch(e){}}
+
+let BOOKS=[...DEFAULT_BOOKS];
+try{if(safeGet('huda-cats-v')===BOOKS_VERSION){const c=JSON.parse(safeGet('huda-cats')||'null');if(c&&Array.isArray(c.l)&&c.l.length){CATS=c.l;CAT_ICON=c.i||{}}}}catch(e){}
+try{const raw=safeGet('huda-books-v')===BOOKS_VERSION?safeGet('huda-books'):null;if(raw){const parsed=JSON.parse(raw);if(Array.isArray(parsed)&&parsed.length)BOOKS=parsed}}catch(e){BOOKS=[...DEFAULT_BOOKS]}
+
+let isAdmin=safeSessionGet('huda-admin')==='1';
+let draftImg='';
+let editingId=null;
+
+function saveBooks(){safeSet('huda-books-v',BOOKS_VERSION);if(!safeSet('huda-books',JSON.stringify(BOOKS))){toast('مساحة التخزين ممتلئة، استخدم صورة أصغر أو رابطاً')}}
+const find=id=>BOOKS.find(b=>b.id===id);
+function syncAdminUI(){
+  const n1=$('#admNav');
+  if(n1)n1.hidden=!isAdmin;
+}
+
+function openPinModal(){
+  const m=$('#pinModal');
+  if(!m)return;
+  m.classList.add('open');
+  setTimeout(()=>{const inp=$('#pinInput');if(inp)inp.focus()},120);
+}
+
+let logoClicks=0,logoTimer=null;
+function handleLogoTap(){
+  logoClicks++;
+  clearTimeout(logoTimer);
+  logoTimer=setTimeout(()=>{logoClicks=0},2500);
+  if(logoClicks>=5){
+    logoClicks=0;
+    if(isAdmin){location.hash='#/admin';render();return}
+    openPinModal();
+  }else if(location.hash!=='#/'&&location.hash!==''){
+    location.hash='#/';
+  }
+}
+const logoEl=$('#logoTrigger');
+if(logoEl)logoEl.addEventListener('click',handleLogoTap);
+
+function closePinModal(){const m=$('#pinModal');if(m)m.classList.remove('open');const inp=$('#pinInput');if(inp)inp.value=''}
+let pinFails=0,pinLock=0;
+const nd0=s=>String(s).replace(/[٠-٩]/g,d=>d.charCodeAt(0)-1632).replace(/[۰-۹]/g,d=>d.charCodeAt(0)-1776).replace(/\s+/g,'');
+const nd=s=>nd0(s).replace(/\D/g,'');
+function tryPin(v){v=nd(v);if(Date.now()<pinLock){toast('محاولات كثيرة، انتظر 30 ثانية');return false}if(v===nd(STORE.adminPin)){pinFails=0;isAdmin=true;safeSessionSet('huda-admin','1');return true}if(++pinFails>=3){pinLock=Date.now()+30000;pinFails=0}toast('كلمة السر غير صحيحة');return false}
+function adminLogin(f){if(tryPin(f.pin.value)){syncAdminUI();toast('مرحباً بك في لوحة المسؤول');render()}else f.pin.value=''}
+function checkPin(){
+  const inp=$('#pinInput');
+  if(inp&&tryPin(inp.value)){
+    closePinModal();
+    syncAdminUI();
+    toast('مرحباً بك في لوحة المسؤول');
+    location.hash='#/admin';
+    render();
+  }else if(inp){inp.value='';inp.focus()}
+}
+function logoutAdmin(){isAdmin=false;editingId=null;safeSessionSet('huda-admin','0');syncAdminUI();toast('تم تسجيل الخروج');location.hash='#/';render()}
+
+function compressImage(file,cb){
+  const r=new FileReader();
+  r.onload=ev=>{
+    const im=new Image();
+    im.onload=()=>{
+      const max=600,sc=Math.min(1,max/Math.max(im.width,im.height));
+      const cv=document.createElement('canvas');
+      cv.width=Math.round(im.width*sc);cv.height=Math.round(im.height*sc);
+      const g=cv.getContext('2d');g.fillStyle='#fff';g.fillRect(0,0,cv.width,cv.height);g.drawImage(im,0,0,cv.width,cv.height);
+      cb(cv.toDataURL('image/jpeg',.75));
+    };
+    im.src=ev.target.result;
+  };
+  r.readAsDataURL(file);
+}
+
+let cart=[];
+try{const rc=safeGet('huda-cart');if(rc){const pc=JSON.parse(rc);if(Array.isArray(pc))cart=pc}}catch(e){}
+cart=cart.filter(l=>find(l.id)&&l.q>0);
+let WISH=[];try{WISH=JSON.parse(safeGet('huda-wish')||'[]').filter(find)}catch(e){}
+const isW=id=>WISH.includes(id);
+function togW(id,el){WISH=isW(id)?WISH.filter(x=>x!==id):[...WISH,id];safeSet('huda-wish',JSON.stringify(WISH));if(el)el.classList.toggle('on',isW(id));toast(isW(id)?'أُضيف إلى المفضلة':'أُزيل من المفضلة');save();if(location.hash.startsWith('#/wishlist'))render()}
+let RECENT=[];try{RECENT=JSON.parse(safeGet('huda-recent')||'[]')}catch(e){}
+const recentList=id=>RECENT.filter(x=>x!==id).map(find).filter(Boolean).slice(0,4);
+const addRecent=id=>{RECENT=[id,...RECENT.filter(x=>x!==id)].slice(0,8);safeSet('huda-recent',JSON.stringify(RECENT))};
+const pl=(n,a,b,c,d)=>n===0?'لا '+c:n===1?a:n===2?b:n<=10?n+' '+c:n+' '+d;
+const save=()=>{
+  const w=$('#wcnt');if(w){w.hidden=!WISH.length;w.textContent=WISH.length}
+  safeSet('huda-cart',JSON.stringify(cart));
+  const n=cart.reduce((a,l)=>a+l.q,0),c=$('#cnt');
+  if(c){c.hidden=!n;c.textContent=n}
+};
+function add(id){const b=find(id),l=cart.find(x=>x.id===id);if(!b||!b.stock)return;if(l){if(l.q>=b.stock){toast('بلغت أقصى كمية متوفرة');return}l.q++}else cart.push({id,q:1});save();toast('أُضيف إلى السلة')}
+function setQ(id,q){const b=find(id);cart=q<=0?cart.filter(l=>l.id!==id):cart.map(l=>l.id===id?{...l,q:Math.min(q,b?.stock||q)}:l);save();render()}
+const total=()=>cart.reduce((a,l)=>a+l.q*(find(l.id)?.price||0),0);
+
+const cover=b=>okImg(b.img)&&b.img
+  ?`<div class="cv"><img class="cov-img" src="${esc(b.img)}" alt="${esc(b.title)}" loading="lazy"><div class="sp"></div></div>`
+  :`<div class="cv" style="background:${esc(b.hue||'#14452F')}"><div class="pat"></div><div class="in">${book}<h3>${esc(b.title)}</h3><p>${esc(b.author)}</p></div><div class="sp"></div></div>`;
+const card=b=>`<article class="card"><button class="heart ${isW(b.id)?'on':''}" aria-label="المفضلة" onclick="togW('${esc(b.id)}',this)">♥</button>${b.old>b.price?`<span class="disc">-${Math.round((1-b.price/b.old)*100)}%</span>`:''}<a href="#/book/${encodeURIComponent(b.id)}" class="${b.stock?'':'off'}">${cover(b)}</a><div class="m"><div><small>${esc(b.cat)}</small><a class="n" href="#/book/${encodeURIComponent(b.id)}">${esc(b.title)}</a><div class="au">${esc(b.author)}</div></div><div class="pr">${dzd(b.price)}${b.old>b.price?`<s>${dzd(b.old)}</s>`:''}</div></div><button class="btn btn-out" ${b.stock?`onclick="add('${esc(b.id)}')"`:'disabled'}>${b.stock?'أضف إلى السلة':'غير متوفر حالياً'}</button>${b.stock?`<button class="btn btn-gold" style="margin-top:8px" onclick="openBuy('${esc(b.id)}')">⚡ اشترِ الآن</button>`:''}</article>`;
+const ornTitle=t=>`<div class="sh-orn"><span class="line"></span><h2 class="pill-title">${t}</h2><span class="line"></span></div>`;
+const head=(k,t)=>`<div class="sh"><p class="k">${k}</p><h2 class="t">${t}</h2><div class="rule"></div></div>`;
+const newest=()=>[...BOOKS].sort((a,b)=>(b.added||'').localeCompare(a.added||''));
+
+const CAT_STYLES=[
+  {bg:'linear-gradient(135deg,#F3E3BD,#E2C07A)',ic:'<svg viewBox="0 0 64 64" fill="none"><path d="M12 18c0-3 2.5-5 5.5-5H30c2 0 2 1.5 2 3v32c0-1.5-1.5-3-3.5-3H17.5c-3 0-5.5 2-5.5 5V18z" fill="#14452F" stroke="#C89226" stroke-width="2.5"/><path d="M52 18c0-3-2.5-5-5.5-5H34c-2 0-2 1.5-2 3v32c0-1.5 1.5-3 3.5-3h11c3 0 5.5 2 5.5 5V18z" fill="#14452F" stroke="#C89226" stroke-width="2.5"/><path d="M22 54l10-8 10 8" stroke="#9A6B16" stroke-width="3" stroke-linecap="round"/></svg>'},
+  {bg:'linear-gradient(135deg,#D3E8DF,#9CC9B8)',ic:'<svg viewBox="0 0 64 64" fill="none"><rect x="16" y="10" width="32" height="44" rx="4" fill="#14452F" stroke="#EBB648" stroke-width="2.5"/><circle cx="32" cy="28" r="7" stroke="#EBB648" stroke-width="2"/><path d="M23 43h18" stroke="#EBB648" stroke-width="2.5" stroke-linecap="round"/></svg>'},
+  {bg:'linear-gradient(135deg,#F2D8CE,#DDA894)',ic:'<svg viewBox="0 0 64 64" fill="none"><path d="M32 10c-9 9-16 14-16 24v18h32V34c0-10-7-15-16-24z" fill="#14452F" stroke="#C89226" stroke-width="2.5"/><path d="M10 24v28M54 24v28" stroke="#14452F" stroke-width="3" stroke-linecap="round"/><circle cx="32" cy="34" r="4" fill="#EBB648"/></svg>'},
+  {bg:'linear-gradient(135deg,#D4E4EC,#9DBFD0)',ic:'<svg viewBox="0 0 64 64" fill="none"><rect x="14" y="14" width="10" height="38" rx="2" fill="#14452F" stroke="#EBB648" stroke-width="2"/><rect x="27" y="10" width="10" height="42" rx="2" fill="#1E5F42" stroke="#EBB648" stroke-width="2"/><rect x="40" y="16" width="10" height="36" rx="2" fill="#0D3121" stroke="#EBB648" stroke-width="2"/></svg>'},
+  {bg:'linear-gradient(135deg,#E0DCEE,#B3AACF)',ic:'<svg viewBox="0 0 64 64" fill="none"><path d="M38 14a16 16 0 1 0 12 26 13 13 0 1 1-12-26z" fill="#14452F" stroke="#C89226" stroke-width="2.5"/><path d="M45 18l1.5 3.5 3.5.5-2.5 2.5.5 3.5-3-1.8-3 1.8.5-3.5-2.5-2.5 3.5-.5z" fill="#C89226"/></svg>'},
+  {bg:'linear-gradient(135deg,#E0E8CF,#B5C894)',ic:'<svg viewBox="0 0 64 64" fill="none"><path d="M32 12v40M32 36c-10 0-16-6-16-14 8 0 14 4 16 14zM32 28c10 0 16-6 16-14-8 0-14 4-16 14z" fill="#14452F" stroke="#C89226" stroke-width="2" stroke-linejoin="round"/></svg>'}
+];
+
+function home(){
+  const au=[...new Set(BOOKS.map(b=>b.author))];
+  const heroBooks=BOOKS.filter(b=>b.best).slice(0,3).map((b,i)=>`<div class="cv" style="background:${esc(b.hue||'#14452F')};inset-inline-start:${i*24}%;top:${[10,0,16][i]}%;rotate:${[-6,1,7][i]}deg;z-index:${i+2}">${b.img?`<img class="cov-img" src="${esc(b.img)}" alt="${esc(b.title)}">`:`<div class="pat"></div><div class="in">${book}<h3>${esc(b.title)}</h3><p>${esc(b.author)}</p></div>`}<div class="sp"></div></div>`).join('');
+
+  return `
+  <div class="hero-wrap">
+    <div class="hero pat">
+      <div class="hg">
+        <div class="hero-content">
+          <h1>مكتبة الهدى والنور</h1>
+          <div class="h-sub">للكتاب الديني</div>
+          <div><span class="hero-badge">مصدر موثوق لطلب العلم والهدى</span></div>
+          <div class="hero-checks">
+            <span><i>✓</i> كتب أصلية ومعتمدة</span>
+            <span><i>✓</i> أسعار مناسبة</span>
+            <span><i>✓</i> توصيل سريع وآمن</span>
+          </div>
+          <div class="hero-cta-row">
+            <a class="btn btn-gold" href="#/catalogue">
+              <svg class="i" viewBox="0 0 24 24"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></svg>
+              تسوّق الآن
+            </a>
+          </div>
+        </div>
+        <div class="hero-visual">
+          <div class="mosque-bg">
+            <svg width="320" height="240" viewBox="0 0 320 240" fill="none">
+              <path d="M160 20c-35 35-60 55-60 95v105h120V115c0-40-25-60-60-95z" fill="#EBB648"/>
+              <rect x="65" y="65" width="16" height="155" fill="#EBB648"/>
+              <rect x="239" y="65" width="16" height="155" fill="#EBB648"/>
+            </svg>
+          </div>
+          <div class="stack">${heroBooks}</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="trust-strip">
+    <div class="trust-box">
+      <div class="trust-item">
+        <div class="trust-ic"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="6"/><path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11"/></svg></div>
+        <div><b>جودة مضمونة</b><small>طبعات محققة ومعتمدة</small></div>
+      </div>
+      <div class="trust-item">
+        <div class="trust-ic"><svg viewBox="0 0 24 24"><rect x="1" y="3" width="15" height="13" rx="2"/><path d="M16 8h4l3 3v5h-7V8z"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/></svg></div>
+        <div><b>شحن سريع</b><small>توصيل لـ 58 ولاية</small></div>
+      </div>
+      <div class="trust-item">
+        <div class="trust-ic"><svg viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg></div>
+        <div><b>دفع آمن وموثوق</b><small>الدفع عند الاستلام</small></div>
+      </div>
+      <div class="trust-item">
+        <div class="trust-ic"><svg viewBox="0 0 24 24"><path d="M3 18v-6a9 9 0 0 1 18 0v6"/><path d="M21 19a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3zM3 19a2 2 0 0 0 2 2h1a2 2 0 0 0 2-2v-3a2 2 0 0 0-2-2H3z"/></svg></div>
+        <div><b>دعم ومساعدة مستمرة</b><small>لخدمتكم دائماً عبر واتساب</small></div>
+      </div>
+    </div>
+  </div>
+
+  <section class="sec w">
+    ${ornTitle('أقسام المكتبة')}
+    <div class="cats">
+      ${CATS.map((c,i)=>`<a class="cat-card" href="#/catalogue?cat=${encodeURIComponent(c)}">
+        <span class="cat-cnt">${pl(BOOKS.filter(b=>b.cat===c).length,'كتاب واحد','كتابان','كتب','كتاباً')}</span>
+        <div class="cat-art" style="background:${CAT_STYLES[i%CAT_STYLES.length].bg}">${CAT_STYLES[i%CAT_STYLES.length].ic}</div>
+        <div class="cat-pill">${esc(c)}</div>
+      </a>`).join('')}
+    </div>
+  </section>
+
+  <section class="sec w" style="padding-top:12px">${head('وصل حديثاً','أحدث الإصدارات')}<div class="grid">${newest().slice(0,4).map(card).join('')}</div></section>
+
+  <div class="alt"><section class="sec w">${head('مختارات المكتبة','الأكثر طلباً')}<div class="grid">${BOOKS.filter(b=>b.best).slice(0,4).map(card).join('')}</div></section></div>
+
+  <section class="sec w">${head('أعلام وعلماء','مؤلفون في مكتبتنا')}<div class="au-l">${au.map(a=>`<a href="#/catalogue?q=${encodeURIComponent(a)}"><b>${esc(a)}</b><span>${pl(BOOKS.filter(b=>b.author===a).length,'عنوان واحد','عنوانان','عناوين','عنواناً')}</span></a>`).join('')}</div></section>
+
+  <div class="w"><div class="cta pat"><div class="in"><div><p class="k" style="color:var(--gold-l)">الطلب الخاص</p><h2>لم تجد كتابك؟ اطلبه وسنسعى لتوفيره.</h2><p>أرسل عنوان الكتاب واسم المؤلف، ونعود إليك عبر واتساب بالتوفّر والسعر.</p></div><div style="text-align:end"><a class="btn btn-gold" href="#/request">قدّم طلباً خاصاً</a></div></div></div></div>
+
+  <div class="w mis"><div><p class="k">رسالتنا</p><h2>كتابٌ موثوق، في يد طالب علم.</h2></div><div><p>نؤمن أن القارئ يستحق طبعة محقَّقة، ووصفاً صادقاً، وسعراً معلناً لا مفاجآت فيه.</p><p>نختار عناوين المكتبة من أمهات الكتب ومتونها وشروحها، ونعتني بحالة النسخة وبيانات الناشر، ونتولى الطلبات الخاصة حتى لا يتعطل بحثك عن كتاب بعينه.</p></div></div>
+
+  ${SHOW_TESTI?`<div class="alt"><section class="sec w">${head('آراء القرّاء','ماذا يقول عملاؤنا')}<div class="tm">${TESTI.map(t=>`<figure><blockquote>«${t[1]}»</blockquote><figcaption>${t[0]}</figcaption></figure>`).join('')}</div></section></div>`:''}`;
+}
+
+let F={q:'',cat:'',av:'',sort:'new'};
+function catalogue(p){
+  F={q:p.get('q')||'',cat:p.get('cat')||'',av:p.get('av')||'',sort:p.get('sort')||'new',n:12};
+  return `<section class="w pg">${head('الكتب','فهرس المكتبة')}<input class="big" id="q" value="${esc(F.q)}" placeholder="ابحث بعنوان الكتاب أو اسم المؤلف" aria-label="بحث" autocomplete="off">
+  <div class="chips" id="cc"></div><div class="bar"><div class="chips" style="margin:0" id="ac"></div><select id="so" aria-label="الترتيب"><option value="new">الأحدث وصولاً</option><option value="best">الأكثر طلباً</option><option value="asc">السعر: الأقل أولاً</option><option value="desc">السعر: الأعلى أولاً</option></select></div>
+  <p id="rc" style="margin-top:24px;font-size:14px;color:var(--mut);font-weight:700"></p><div class="grid" id="res" style="margin-top:16px"></div></section>`;
+}
+function filt(){
+  const nq=norm(F.q);let r=BOOKS.filter(b=>(!nq||norm(b.title).includes(nq)||norm(b.author).includes(nq))&&(!F.cat||b.cat===F.cat)&&(!F.av||(F.av==='in'?b.stock>0:b.stock===0)));
+  r.sort((a,b)=>F.sort==='best'?(b.best||0)-(a.best||0):F.sort==='asc'?a.price-b.price:F.sort==='desc'?b.price-a.price:(b.added||'').localeCompare(a.added||''));
+  const chip=(on,l,k,v)=>`<button class="chip ${on?'on':''}" aria-pressed="${!!on}" data-k="${k}" data-v="${esc(v)}" onclick="F[this.dataset.k]=this.dataset.v;F.n=12;filt()">${esc(l)}</button>`;
+  $('#cc').innerHTML=chip(!F.cat,'الكل','cat','')+CATS.map(c=>chip(F.cat===c,c,'cat',c)).join('');
+  $('#ac').innerHTML=chip(!F.av,'الكل','av','')+chip(F.av==='in','متوفر','av','in')+chip(F.av==='out','نفد','av','out');
+  $('#so').value=F.sort;$('#rc').textContent=pl(r.length,'نتيجة واحدة','نتيجتان','نتائج','نتيجة');
+  $('#res').innerHTML=r.length?r.slice(0,F.n).map(card).join('')+(r.length>F.n?`<div style="grid-column:1/-1;text-align:center"><button class="btn btn-out" onclick="F.n+=12;filt()">عرض المزيد</button></div>`:''):`<div style="grid-column:1/-1;text-align:center;padding:64px 0"><p style="font-size:20px">لا توجد نتائج مطابقة.</p><a class="btn btn-green" style="margin-top:24px" href="#/request?title=${encodeURIComponent(F.q)}">اطلب هذا الكتاب</a></div>`;
+}
+function detail(id){
+  const b=find(id);if(!b)return `<div class="w pg" style="text-align:center"><p>الكتاب غير موجود.</p><a class="btn btn-green" style="margin-top:24px" href="#/catalogue">العودة للفهرس</a></div>`;
+  document.title=`${b.title} — ${b.author} | ${STORE.name}`;
+  const rel=BOOKS.filter(x=>x.cat===b.cat&&x.id!==b.id).slice(0,4),rv=recentList(b.id);addRecent(b.id);setMeta((b.desc||'').slice(0,155));setLD(prodLD(b));
+  const st=!b.stock?['غير متوفر حالياً','#B91C1C']:b.stock<8?[`متبقٍ ${pl(b.stock,'نسخة واحدة','نسختان','نسخ','نسخة')} فقط`,'#B45309']:['متوفر في المخزون','#14452F'];
+  return `<section class="w pg"><nav class="crumb" aria-label="مسار التنقل"><a href="#/">الرئيسية</a>›<a href="#/catalogue">الفهرس</a>›<a href="#/catalogue?cat=${encodeURIComponent(b.cat)}">${esc(b.cat)}</a>›<span>${esc(b.title)}</span></nav><div class="det">${cover(b)}<div><p class="k">${esc(b.cat)}</p><h1>${esc(b.title)}</h1><p style="font-size:18px;color:var(--mut);margin-top:4px">${esc(b.author)}</p>
+  <div class="price">${dzd(b.price)}${b.old>b.price?` <s style="font-size:16px;color:var(--mut);font-weight:600">${dzd(b.old)}</s>`:''}</div><p style="font-size:14px;font-weight:700;color:${st[1]}">${st[0]}</p><p style="margin-top:18px;line-height:2;max-width:560px">${esc(b.desc)}</p>
+  <dl><div><dt>المؤلف</dt><dd>${esc(b.author)}</dd></div><div><dt>الناشر</dt><dd>${esc(b.publisher)}</dd></div><div><dt>القسم</dt><dd>${esc(b.cat)}</dd></div><div><dt>عدد الصفحات</dt><dd>${esc(b.pages)}</dd></div></dl>
+  <div style="display:flex;gap:14px;flex-wrap:wrap">${b.stock?`<button class="btn btn-green" onclick="add('${esc(b.id)}')">أضف إلى السلة</button>`:`<a class="btn btn-green" target="_blank" rel="noopener" href="${wa('السلام عليكم، أود الاستفسار عن توفير كتاب: '+b.title+' — '+b.author)}">${wasvg}اسأل عن توفيره</a>`}${b.stock?`<button class="btn btn-gold" onclick="openBuy('${esc(b.id)}')">⚡ اشترِ الآن</button>`:''}<a class="btn btn-out" href="#/cart">عرض السلة</a><button class="btn btn-out" onclick="togW('${esc(b.id)}');render()">${isW(b.id)?'♥ في المفضلة':'♡ أضف للمفضلة'}</button><button class="btn btn-out" onclick="shareBook('${esc(b.id)}')">مشاركة</button></div></div></div>
+  ${rel.length?`<div style="margin-top:72px">${head('قد يهمّك','من القسم نفسه')}<div class="grid">${rel.map(card).join('')}</div></div>`:''}${rv.length?`<div style="margin-top:56px">${head('تصفحتَها مؤخراً','شاهدتَ سابقاً')}<div class="grid">${rv.map(card).join('')}</div></div>`:''}</section>`;
+}
+function cartPage(){
+  if(!cart.length)return `<section class="w pg" style="text-align:center;padding:112px 20px"><h1 style="font-family:'Amiri',serif;color:var(--g);font-size:38px">سلتك فارغة</h1><a class="btn btn-green" style="margin-top:24px" href="#/catalogue">تصفّح الكتب</a></section>`;
+  const rows=cart.map(l=>{const b=find(l.id);if(!b)return '';return `<div class="li"><a href="#/book/${encodeURIComponent(b.id)}">${cover(b)}</a><div style="flex:1"><a href="#/book/${encodeURIComponent(b.id)}" style="font-weight:800;font-size:16px">${esc(b.title)}</a><p style="font-size:13px;color:var(--mut)">${esc(b.author)}</p><p style="font-size:14px;color:var(--g);font-weight:700;margin-top:4px">${dzd(b.price)}</p>
+  <div style="display:flex;gap:16px;align-items:center;margin-top:12px"><div class="q"><button aria-label="إنقاص" onclick="setQ('${esc(b.id)}',${l.q-1})">−</button><span>${l.q}</span><button aria-label="زيادة" onclick="setQ('${esc(b.id)}',${l.q+1})" ${l.q>=b.stock?'disabled':''}>+</button></div><button style="background:none;border:0;color:#B91C1C;font-size:13px;font-weight:700;cursor:pointer" onclick="setQ('${esc(b.id)}',0)">حذف</button></div></div><b>${dzd(l.q*b.price)}</b></div>`}).join('');
+  return `<section class="w pg">${head('السلة','مراجعة الطلب')}<div class="cart"><div>${rows}</div>
+  <aside class="sum"><h2 style="font-size:20px;margin-bottom:8px">ملخص الطلب</h2><div class="r"><span>المجموع الفرعي</span><span>${dzd(total())}</span></div><div class="r"><span>التوصيل (تقديري)</span><span id="shv"></span></div><p id="fsp" style="font-size:12px;opacity:.9;margin:8px 0"></p><div class="r tt"><span>الإجمالي</span><b id="ttv"></b></div>
+  <div style="margin-top:18px"><input class="fld" id="cn" placeholder="الاسم الكامل *" aria-label="الاسم" autocomplete="name" value="${esc(CUST.n)}" oninput="setC('n',this.value)"><input class="fld" id="cp" type="tel" autocomplete="tel" placeholder="رقم الهاتف (مثال: 0559771947) *" aria-label="الهاتف" value="${esc(CUST.p)}" oninput="setC('p',this.value)">
+  <select class="fld" id="cw" aria-label="الولاية" onchange="setC('w',this.value)"><option value="">اختر الولاية *</option>${WILAYAS.map(w=>`<option value="${esc(w)}" ${CUST.w===w?'selected':''}>${esc(w)}</option>`).join('')}</select>
+  <select class="fld" id="cd" aria-label="نوع التوصيل" onchange="setC('d',this.value)"><option value="إلى المنزل" ${CUST.d==='إلى المنزل'?'selected':''}>التوصيل إلى المنزل</option><option value="إلى مكتب التوصيل" ${CUST.d!=='إلى المنزل'?'selected':''}>التوصيل إلى مكتب التوصيل</option></select></div>
+  <input class="fld" placeholder="البلدية والعنوان المختصر (مطلوب للتوصيل إلى المنزل)" aria-label="العنوان" autocomplete="street-address" value="${esc(CUST.a||'')}" oninput="setC('a',this.value)">
+  <label style="display:flex;gap:8px;align-items:center;font-size:12px;margin-bottom:10px"><input type="checkbox" ${REM?'checked':''} onchange="setRem(this.checked)"> تذكّر بياناتي على هذا الجهاز لطلبي القادم</label>
+  <p style="font-size:12px;line-height:1.8;opacity:.85;margin:0 0 12px">الدفع عند الاستلام. رسوم التوصيل تقديرية وتُؤكَّد عبر واتساب قبل الشحن.</p>
+  <button class="btn btn-gold" style="width:100%" onclick="order()">${wasvg}تأكيد الطلب عبر واتساب</button><button style="display:block;margin:14px auto 0;background:none;border:0;color:#fff;font-size:12px;opacity:.75;cursor:pointer" onclick="if(confirm('تفريغ السلة؟')){cart=[];save();render()}">تفريغ السلة</button></aside></div></section>`;
+}
+let CUST={n:'',p:'',w:'',d:'إلى المنزل',a:''};
+let REM=safeGet('huda-rem')==='1';
+if(REM){try{Object.assign(CUST,JSON.parse(safeGet('huda-cust')||'{}'))}catch(e){}}else{try{localStorage.removeItem('huda-cust')}catch(e){}}
+function setRem(v){REM=v;safeSet('huda-rem',v?'1':'0');if(v)safeSet('huda-cust',JSON.stringify(CUST));else{try{localStorage.removeItem('huda-cust')}catch(e){}}}
+const shipFee=(w,d)=>{if(!w)return null;const r=SHIP_BY[w.slice(0,2)]||SHIP[SOUTH.includes(w.slice(0,2))?'south':'north'];return d==='إلى المنزل'?r[1]:r[0]};
+const shipCost=()=>{const f=shipFee(CUST.w,CUST.d);return f==null?null:(SHIP.free&&total()>=SHIP.free?0:f)};
+function updSum(){const s=shipCost(),a=$('#shv'),b=$('#ttv'),p=$('#fsp');if(a)a.textContent=s==null?'اختر الولاية':s===0?'مجاني':dzd(s);if(b)b.textContent=dzd(total()+(s||0));if(p)p.textContent=SHIP.free?(total()>=SHIP.free?'حصلت على توصيل مجاني 🎉':'أضف '+dzd(SHIP.free-total())+' للحصول على توصيل مجاني'):''}
+function setC(k,v){CUST[k]=v;if(REM)safeSet('huda-cust',JSON.stringify(CUST));if(k==='w'||k==='d')updSum()}
+function order(){
+  const{n,p,w,d,a}=CUST;
+  if(!n.trim()||!p.trim()||!w){toast('يرجى إدخال الاسم والهاتف والولاية');return}
+  if(!validPhone(p)){toast('رقم الهاتف غير صحيح');return}
+  if(d==='إلى المنزل'&&!String(a||'').trim()){toast('اكتب البلدية والعنوان للتوصيل إلى المنزل');return}
+  const s=shipCost(),ref='HN-'+Date.now().toString(36).toUpperCase().slice(-6);
+  const lines=cart.map(l=>{const b=find(l.id);return b?`• ${b.title} (${b.author}) × ${l.q} = ${dzd(l.q*b.price)}`:''}).filter(Boolean).join('\n');
+  const m=`السلام عليكم، أود تأكيد الطلب التالي من ${STORE.name}:\nرقم الطلب: ${ref}\n\n${lines}\n\nالمجموع: ${dzd(total())}\nالتوصيل (${d}، تقديري): ${s===0?'مجاني':dzd(s)}\nالإجمالي: ${dzd(total()+s)}\nالدفع: عند الاستلام\n\nالاسم: ${n.trim()}\nالهاتف: ${p.trim()}\nالولاية: ${w}${String(a||'').trim()?'\nالعنوان: '+String(a).trim():''}`;
+  window.open(wa(m),'_blank','noopener');
+  setTimeout(()=>{if(confirm('هل أرسلت الطلب عبر واتساب؟ اضغط موافق لتفريغ السلة.')){cart=[];save();render()}},1500);
+}
+function request(p){
+  return `<section class="w pg rq"><div>${head('الطلب الخاص','لم تجد كتابك؟ اطلبه الآن')}<p style="line-height:2;color:var(--mut)">املأ البيانات وسيُفتح لك واتساب برسالة جاهزة. نردّ عليك بالتوفّر والسعر والمدة المتوقعة.</p></div>
+  <form onsubmit="event.preventDefault();sendReq(this)"><input class="fld" name="t" required placeholder="عنوان الكتاب *" aria-label="عنوان الكتاب" value="${esc(p.get('title')||'')}"><input class="fld" name="a" placeholder="اسم المؤلف" aria-label="المؤلف">
+  <div class="two"><input class="fld" name="p" type="tel" required placeholder="رقم الهاتف *" aria-label="الهاتف"><input class="fld" name="c" required placeholder="الولاية / المدينة *" aria-label="المدينة"></div>
+  <textarea class="fld" name="n" rows="4" placeholder="تفاصيل إضافية (الناشر، الطبعة، المحقق…)" aria-label="تفاصيل"></textarea><button class="btn btn-green" style="width:100%">${wasvg}أرسل الطلب عبر واتساب</button></form></section>`;
+}
+function sendReq(f){const v=f.elements;
+  if(!validPhone(v.p.value.trim())){toast('رقم الهاتف غير صحيح');return}
+  const m=`السلام عليكم، أود طلب كتاب غير متوفر:\n\nالكتاب: ${v.t.value}\nالمؤلف: ${v.a.value||'غير محدد'}\nالهاتف: ${v.p.value}\nالمدينة: ${v.c.value}\nتفاصيل: ${v.n.value||'—'}`;
+  window.open(wa(m),'_blank','noopener')}
+
+function adminPage(){
+  if(!isAdmin){
+    return `<section class="w pg" style="text-align:center;padding:84px 20px">
+      <h1 style="font-family:'Amiri',serif;color:var(--g);font-size:34px">دخول المسؤول</h1>
+      <p style="margin:10px 0 24px;color:var(--mut)">أدخل الرقم السري لإدارة الكتب والأسعار والصور.</p>
+      <div style="max-width:340px;margin:auto;background:#fff;padding:24px;border-radius:18px;border:1.5px solid var(--gold)">
+        <form onsubmit="event.preventDefault();adminLogin(this)">
+          <input class="fld" name="pin" type="password" inputmode="numeric" required placeholder="كلمة السر" style="text-align:center;font-size:20px;letter-spacing:.25em">
+          <button class="btn btn-green" style="width:100%" type="submit">دخول لوحة الإدارة</button>
+        </form>
+      </div>
+    </section>`;
+  }
+  const eb=editingId?find(editingId):null;
+  if(!eb)editingId=null;
+  draftImg=eb?(eb.img||''):'';
+  return `<section class="w pg"><div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px">${head('لوحة المسؤول','إدارة الكتب والصور')}<div style="display:flex;gap:8px;flex-wrap:wrap"><button class="btn btn-gold" onclick="copyCode()">نسخ كود المتجر</button><button class="btn btn-out" onclick="exportJson()">تصدير JSON</button><label class="btn btn-out" style="cursor:pointer">استيراد JSON<input type="file" accept=".json,application/json" hidden onchange="importJson(this)"></label><button class="btn btn-out" onclick="resetBooks()">استعادة الافتراضي</button><button class="btn btn-green" onclick="logoutAdmin()">تسجيل خروج</button></div></div>
+  <div class="note">⚠️ التعديلات هنا تُحفظ في <b>متصفحك فقط</b> ولا يراها الزبائن. لنشرها: اضغط «نسخ كود المتجر»، استبدل به الأسطر <code>DEFAULT_ICONS</code> و<code>DEFAULT_CATS</code> و<code>DEFAULT_BOOKS</code> في الملف، زد <code>BOOKS_VERSION</code>، ثم ارفع الملف. (استعمل روابط صور لا صوراً مرفوعة، لتبقى الصفحة خفيفة.)</div>
+  <div class="adm-box" id="admFormBox"><div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:18px"><h3 style="font-size:20px;color:var(--g)">${eb?'✏️ تعديل كتاب: '+esc(eb.title):'➕ إضافة كتاب جديد'}</h3>${eb?`<button class="btn btn-out" style="padding:6px 14px" onclick="editingId=null;render()">إلغاء التعديل</button>`:''}</div>
+  <form onsubmit="event.preventDefault();saveBookForm(this)">
+    <div class="two">
+      <input class="fld" name="title" required placeholder="عنوان الكتاب *" value="${esc(eb?.title||'')}">
+      <input class="fld" name="author" required placeholder="اسم المؤلف *" value="${esc(eb?.author||'')}">
+    </div>
+    <div class="two">
+      <input class="fld" name="publisher" placeholder="دار النشر (مثال: دار ابن كثير)" value="${esc(eb?.publisher||'')}">
+      <select class="fld" name="cat">${CATS.map(c=>`<option value="${esc(c)}" ${eb?.cat===c?'selected':''}>${esc(c)}</option>`).join('')}</select>
+    </div>
+    <div class="two">
+      <input class="fld" name="price" type="number" min="0" required placeholder="السعر بالدينار الجزائري *" value="${eb?eb.price:''}">
+      <input class="fld" name="stock" type="number" min="0" value="${eb?eb.stock:10}" required placeholder="الكمية المتوفرة *">
+    </div>
+    <div class="two"><input class="fld" name="old" type="number" min="0" placeholder="السعر قبل الخصم (اختياري)" value="${eb?.old||''}"></div>
+    <div class="two">
+      <input class="fld" name="pages" type="number" min="1" value="${eb?eb.pages:300}" placeholder="عدد الصفحات">
+      <label style="display:flex;align-items:center;gap:8px;margin-bottom:14px;font-size:14px;font-weight:700"><input type="checkbox" name="best" ${eb?.best?'checked':''}> عرض ضمن الأكثر طلباً</label>
+    </div>
+    <div class="two">
+      <div><label style="display:block;font-size:13px;font-weight:700;margin-bottom:6px">رفع صورة الغلاف من جهازك</label><input type="file" accept="image/*" onchange="onPickImg(this)"></div>
+      <input class="fld" name="imgUrl" id="imgUrl" placeholder="أو لصق رابط صورة (https://...)" value="${esc(eb?.img&&!eb.img.startsWith('data:')?eb.img:'')}" oninput="draftImg=this.value.trim();showPreview()">
+    </div>
+    <div id="imgPrev" style="margin-bottom:16px">${draftImg?`<img src="${esc(draftImg)}" alt="معاينة" style="max-height:160px;border-radius:12px;border:2px solid var(--gold)"> <button type="button" class="btn btn-out" style="padding:4px 10px;margin-top:6px" onclick="draftImg='';const u=$('#imgUrl');if(u)u.value='';showPreview()">إزالة الصورة</button>`:''}</div>
+    <textarea class="fld" name="desc" rows="3" placeholder="نبذة مختصرة عن الكتاب">${esc(eb?.desc||'')}</textarea>
+    <button class="btn btn-gold" type="submit">${eb?'حفظ التعديلات':'حفظ وإضافة الكتاب للمتجر'}</button>
+  </form></div>
+  ${catsBox()}
+  <div class="adm-box"><div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px;margin-bottom:12px"><h3 style="font-size:20px;color:var(--g)">📚 الكتب المعروضة (${BOOKS.length})</h3><input class="fld" style="max-width:260px;margin:0;padding:8px 12px" placeholder="بحث سريع في الكتب..." oninput="filterAdminList(this.value)"></div>
+  <div id="admList">${renderAdminItems('')}</div></div></section>`;
+}
+function renderAdminItems(q){
+  const nq=norm(q);
+  const list=BOOKS.filter(b=>!nq||norm(b.title).includes(nq)||norm(b.author).includes(nq));
+  return list.map(b=>`<div class="adm-item"><div><b>${esc(b.title)}</b> — <span style="color:var(--mut)">${esc(b.author)}</span> <br><small style="color:var(--g);font-weight:700">${dzd(b.price)} | مخزون: ${b.stock} | ${esc(b.cat)}</small></div><div style="display:flex;gap:8px;flex:none"><button class="btn btn-out" style="padding:6px 14px" onclick="editBook('${esc(b.id)}')">تعديل</button><button class="btn btn-out" style="padding:6px 14px;color:#B91C1C;border-color:#B91C1C" onclick="delBook('${esc(b.id)}')">حذف</button></div></div>`).join('');
+}
+function filterAdminList(q){const el=$('#admList');if(el)el.innerHTML=renderAdminItems(q)}
+function editBook(id){editingId=id;render();const box=$('#admFormBox');if(box)box.scrollIntoView({behavior:'smooth'})}
+function showPreview(){
+  const p=$('#imgPrev');if(!p)return;
+  p.innerHTML=draftImg?`<img src="${esc(draftImg)}" alt="معاينة" style="max-height:160px;border-radius:12px;border:2px solid var(--gold)"> <button type="button" class="btn btn-out" style="padding:4px 10px;margin-top:6px" onclick="draftImg='';const u=$('#imgUrl');if(u)u.value='';showPreview()">إزالة الصورة</button>`:'';
+}
+function onPickImg(inp){
+  const f=inp.files?.[0];if(!f)return;
+  if(!/^image\/(jpeg|png|webp)$/.test(f.type)){toast('الصور المسموحة: JPG أو PNG أو WEBP');inp.value='';return}
+  if(f.size>8e6){toast('حجم الصورة كبير (الحد 8 ميغابايت)');inp.value='';return}
+  compressImage(f,b64=>{draftImg=b64;const u=$('#imgUrl');if(u)u.value='';showPreview();toast('تم تجهيز الصورة')});
+}
+function saveBookForm(f){
+  const v=f.elements,title=v.title.value.trim(),author=v.author.value.trim();
+  if(!title||!author)return;
+  if(!(Number(v.price.value)>0)){toast('أدخل سعراً صحيحاً أكبر من صفر');return}
+  const img=(draftImg||v.imgUrl.value.trim());
+  if(!okImg(img)){toast('رابط الصورة غير صالح: استعمل رابطاً يبدأ بـ https');return}
+  if(editingId){
+    BOOKS=BOOKS.map(b=>b.id===editingId?{
+      ...b,title,author,
+      publisher:v.publisher.value.trim()||'دار النشر',
+      price:Number(v.price.value)||0,old:Number(v.old.value)||0,
+      cat:v.cat.value,
+      stock:Number(v.stock.value)||0,
+      pages:Number(v.pages.value)||200,
+      best:v.best.checked?1:0,
+      img,
+      desc:v.desc.value.trim()||b.desc
+    }:b);
+    editingId=null;
+    saveBooks();toast('تم تحديث بيانات الكتاب');render();
+    return;
+  }
+  const id=title.toLowerCase().replace(/[^a-z0-9\u0600-\u06FF]+/g,'-')+'-'+Date.now().toString(36);
+  BOOKS.unshift({
+    id,title,author,
+    publisher:v.publisher.value.trim()||'دار النشر',
+    price:Number(v.price.value)||0,old:Number(v.old.value)||0,
+    cat:v.cat.value,
+    stock:Number(v.stock.value)||0,
+    pages:Number(v.pages.value)||200,
+    best:v.best.checked?1:0,
+    added:new Date().toISOString().slice(0,10),
+    hue:'#0B4B43',img,
+    desc:v.desc.value.trim()||'إصدار متوفر في مكتبة الهدى والنور.'
+  });
+  saveBooks();toast('تمت إضافة الكتاب بنجاح');render();
+}
+function delBook(id){if(!confirm('هل تريد حذف هذا الكتاب؟'))return;if(editingId===id)editingId=null;BOOKS=BOOKS.filter(b=>b.id!==id);cart=cart.filter(l=>l.id!==id);WISH=WISH.filter(x=>x!==id);RECENT=RECENT.filter(x=>x!==id);safeSet('huda-wish',JSON.stringify(WISH));safeSet('huda-recent',JSON.stringify(RECENT));save();saveBooks();toast('تم حذف الكتاب');render()}
+function resetBooks(){if(!confirm('هل تريد استعادة الكتب الافتراضية؟'))return;editingId=null;BOOKS=[...DEFAULT_BOOKS];CATS=[...DEFAULT_CATS];CAT_ICON={...DEFAULT_ICONS};saveCats();saveBooks();toast('تمت الاستعادة');render()}
+function exportCode(){return 'const DEFAULT_ICONS='+JSON.stringify(CAT_ICON)+';\nconst DEFAULT_CATS='+JSON.stringify(CATS)+';\nconst DEFAULT_BOOKS='+JSON.stringify(BOOKS)+';'}
+function copyCode(){const t=exportCode();if(t.includes('data:image'))toast('تنبيه: توجد صور مرفوعة تُضخّم الملف، الأفضل روابط صور');(navigator.clipboard?navigator.clipboard.writeText(t).then(()=>toast('تم نسخ الكود')):Promise.reject()).catch(()=>toast('تعذّر النسخ، استخدم تصدير JSON'))}
+function exportJson(){
+  const a=document.createElement('a');
+  a.href=URL.createObjectURL(new Blob([JSON.stringify(BOOKS,null,2)],{type:'application/json'}));
+  a.download='books-huda-nour.json';a.click();toast('تم تصدير ملف JSON');
+}
+
+function setMeta(d){const m=document.querySelector('meta[name=description]');if(m)m.content=d}
+function setLD(o){let s=$('#ld');if(!s){s=document.createElement('script');s.id='ld';s.type='application/ld+json';document.head.appendChild(s)}s.textContent=JSON.stringify(o)}
+const DEF_DESC=document.querySelector('meta[name=description]').content;
+const orgLD=()=>({'@context':'https://schema.org','@type':'BookStore',name:STORE.name,telephone:STORE.phone,email:STORE.email||undefined,address:STORE.address?{'@type':'PostalAddress',streetAddress:STORE.address,addressCountry:'DZ'}:undefined,currenciesAccepted:'DZD'});
+const prodLD=b=>({'@context':'https://schema.org','@type':'Product',name:b.title,description:b.desc,category:b.cat,brand:{'@type':'Brand',name:b.publisher},author:{'@type':'Person',name:b.author},image:b.img&&!b.img.startsWith('data:')?b.img:undefined,offers:{'@type':'Offer',priceCurrency:'DZD',price:b.price,availability:'https://schema.org/'+(b.stock?'InStock':'OutOfStock'),seller:{'@type':'Organization',name:STORE.name}}});
+function buildNav(){
+  const el=$('#navIn');if(!el)return;
+  const h=location.hash.slice(1)||'/',[pt,qs]=h.split('?'),cur=new URLSearchParams(qs||'').get('cat'),s1=pt.split('/')[1]||'';
+  const a=(href,t,on)=>`<a href="${href}" class="${on?'on':''}">${t}</a>`;
+  el.innerHTML=a('#/','🏠 الرئيسية',!s1)+a('#/catalogue','📚 كل الكتب',s1==='catalogue'&&!cur)+CATS.map((c,i)=>a('#/catalogue?cat='+encodeURIComponent(c),esc((CAT_ICON[c]||'📚')+' '+c),cur===c)).join('')+a('#/request','✉️ طلب خاص',s1==='request')+(isAdmin?a('#/admin','⚙️ لوحة المسؤول',s1==='admin'):'');
+}
+function wishPage(){
+  const l=WISH.map(find).filter(Boolean);
+  return `<section class="w pg">${head('المفضلة','كتبك المحفوظة')}${l.length?`<div class="grid">${l.map(card).join('')}</div>`:`<p style="text-align:center;padding:60px 0">لم تضف أي كتاب إلى المفضلة بعد.<br><a class="btn btn-green" style="margin-top:20px" href="#/catalogue">تصفّح الكتب</a></p>`}</section>`;
+}
+function shareBook(id){const b=find(id);if(!b)return;const u=location.href;if(navigator.share)navigator.share({title:b.title,text:b.title+' — '+b.author,url:u}).catch(()=>{});else window.open(wa(b.title+' — '+b.author+'\n'+u),'_blank','noopener')}
+const INFO={
+ shipping:['الشحن والتوصيل',`<p>نوصّل إلى جميع الولايات الـ 58 عبر شركات التوصيل، إلى مكتب التوصيل أو إلى المنزل.</p><h3>المدة</h3><p>المدة المتوقعة: ${STORE.eta} بعد تأكيد الطلب.</p><h3>الرسوم</h3><p>تظهر رسوم التوصيل التقديرية في السلة بحسب الولاية ونوع التوصيل، ونؤكدها لك عبر واتساب قبل الشحن.</p><h3>الدفع</h3><p>الدفع عند الاستلام.</p>`],
+ returns:['الاستبدال والإرجاع',`<ul><li>افحص الطلب عند الاستلام بحضور عامل التوصيل.</li><li>إن وُجد عيب في الطباعة أو كان الكتاب غير المطلوب، يُستبدل خلال ${STORE.returnDays} أيام من الاستلام دون تكلفة إضافية.</li><li>يُشترط أن يكون الكتاب بحالته الأصلية.</li><li>للتواصل بشأن أي مشكلة: واتساب ${STORE.phone}.</li></ul><p class="note">راجع هذا النص وعدّله بما يوافق سياسة متجرك والتزاماتك القانونية.</p>`],
+ privacy:['سياسة الخصوصية',`<p>نجمع فقط الاسم ورقم الهاتف والولاية اللازمة لتنفيذ طلبك. تُرسَل البيانات إلى واتساب مباشرة ولا نبيعها ولا نشاركها مع أطراف أخرى غير شركة التوصيل. يحفظ المتجر سلتك ومفضلتك داخل متصفحك فقط.</p>`],
+ terms:['الشروط والأحكام',`<ul><li>الأسعار بالدينار الجزائري، وقد تتغير دون إشعار مسبق، ويُعتمد السعر المؤكَّد عبر واتساب.</li><li>الطلب لا يُعدّ نهائياً إلا بعد تأكيده من المكتبة.</li><li>الكميات محدودة، وقد يُعتذر عن طلب نفد مخزونه.</li><li>الصور للتوضيح وقد تختلف الطبعة بحسب دار النشر.</li></ul>`],
+ faq:['الأسئلة الشائعة',`<details><summary>كيف أطلب؟</summary><p>أضف الكتب إلى السلة، أدخل بياناتك واضغط «تأكيد الطلب عبر واتساب».</p></details><details><summary>هل الدفع عند الاستلام؟</summary><p>نعم.</p></details><details><summary>كم مدة التوصيل؟</summary><p>${STORE.eta} تقريباً.</p></details><details><summary>الكتاب الذي أبحث عنه غير موجود؟</summary><p>استعمل صفحة «طلب خاص» وسنردّ عليك بالتوفّر والسعر.</p></details>`]
+};
+function infoPage(k){
+  const i=INFO[k];if(!i)return `<div class="w pg" style="text-align:center"><p>الصفحة غير موجودة.</p><a class="btn btn-green" style="margin-top:20px" href="#/">الرئيسية</a></div>`;
+  document.title=i[0]+' | '+STORE.name;
+  return `<section class="w pg">${head('معلومات',i[0])}<div class="info">${i[1]}</div></section>`;
+}
+(function formShim(){
+  const go=f=>{if(!f.getAttribute('onsubmit'))return false;if(!f.checkValidity()){f.reportValidity();return true}f.dispatchEvent(new Event('submit',{cancelable:true,bubbles:true}));return true};
+  document.addEventListener('click',e=>{const b=e.target.closest('button,input[type=submit]');if(!b||!b.form||(b.type&&b.type!=='submit'))return;if(go(b.form))e.preventDefault()},true);
+  document.addEventListener('keydown',e=>{if(e.key!=='Enter'||e.target.tagName!=='INPUT'||!e.target.form)return;if(['checkbox','file','button','submit'].includes(e.target.type))return;if(go(e.target.form))e.preventDefault()},true);
+})();
+(function footerExtras(){
+  const L=[['faq','الأسئلة الشائعة'],['shipping','الشحن والتوصيل'],['returns','الاستبدال والإرجاع'],['privacy','الخصوصية'],['terms','الشروط والأحكام']];
+  $('#fl').innerHTML=L.map(x=>`<a href="#/info/${x[0]}">${x[1]}</a>`).join('');
+  const lg=[STORE.rc&&'السجل التجاري: '+STORE.rc,STORE.nif&&'NIF: '+STORE.nif,STORE.address,STORE.hours&&'أوقات العمل: '+STORE.hours].filter(Boolean);
+  $('#legal').textContent=lg.join(' • ');
+  $('#waFab').href=wa('السلام عليكم، لدي استفسار');
+  document.querySelectorAll('[data-logo]').forEach(i=>i.src=LOGO);
+  const ic=document.createElement('link');ic.rel='icon';ic.href=LOGO;document.head.appendChild(ic);
+  const tt=$('#totop');addEventListener('scroll',()=>{tt.hidden=scrollY<600},{passive:true});tt.onclick=()=>scrollTo({top:0,behavior:'smooth'});
+  addEventListener('keydown',e=>{if(e.key==='Escape'){closePinModal();closeBuy()}});
+})();
+
+const okImg=u=>!u||/^https:\/\/[^\s"'<>]{4,500}$/i.test(u)||(/^data:image\/(jpeg|png|webp);base64,[A-Za-z0-9+\/=]+$/.test(u)&&u.length<900000);
+function cleanBook(b,i){
+  const bad=m=>{throw new Error('الكتاب رقم '+(i+1)+': '+m)};
+  if(!b||typeof b!=='object')bad('بيانات غير صالحة');
+  const s=(v,max,name,req)=>{v=v==null?'':String(v).trim();if(req&&!v)bad(name+' مطلوب');if(v.length>max)bad(name+' طويل جداً');return v};
+  const n=(v,min,max,name,def)=>{if(v===undefined||v===null||v==='')return def;v=Number(v);if(!Number.isFinite(v)||v<min||v>max)bad(name+' غير صالح');return Math.round(v)};
+  const id=s(b.id,80,'المعرّف',1);if(!/^[\w\u0600-\u06FF-]+$/.test(id))bad('المعرّف يحتوي رموزاً غير مسموحة');
+  const img=s(b.img,900000,'الصورة');if(!okImg(img))bad('رابط الصورة يجب أن يبدأ بـ https أو تكون صورة jpeg/png/webp');
+  const added=s(b.added,10,'التاريخ');if(added&&!/^\d{4}-\d{2}-\d{2}$/.test(added))bad('تاريخ غير صالح');
+  const hue=s(b.hue,7,'اللون')||'#0B4B43';if(!/^#[0-9a-fA-F]{6}$/.test(hue))bad('لون غير صالح');
+  return{id,title:s(b.title,150,'العنوان',1),author:s(b.author,100,'المؤلف',1),publisher:s(b.publisher,100,'الناشر')||'دار النشر',price:n(b.price,0,10000000,'السعر',0),old:n(b.old,0,10000000,'السعر القديم',0),cat:s(b.cat,40,'الفئة',1),stock:n(b.stock,0,100000,'المخزون',0),pages:n(b.pages,1,10000,'الصفحات',200),best:b.best?1:0,added,hue,img,desc:s(b.desc,2000,'الوصف')};
+}
+function saveCats(){safeSet('huda-cats-v',BOOKS_VERSION);safeSet('huda-cats',JSON.stringify({l:CATS,i:CAT_ICON}))}
+function catsBox(){
+  const out=BOOKS.filter(b=>!b.stock).length,low=BOOKS.filter(b=>b.stock>0&&b.stock<5).length;
+  return `<div class="adm-box"><p style="font-size:14px;font-weight:700;color:var(--g);margin-bottom:14px">📊 ${BOOKS.length} كتاباً • ${out} نفد • ${low} مخزونه قليل • ${CATS.length} فئات</p>
+  <h3 style="font-size:20px;color:var(--g);margin-bottom:12px">🗂️ إدارة الفئات</h3>
+  <div style="display:flex;gap:8px;flex-wrap:wrap;margin-bottom:14px"><input class="fld" id="nci" style="max-width:76px;margin:0;text-align:center" maxlength="4" placeholder="📚" aria-label="أيقونة الفئة"><input class="fld" id="ncn" style="flex:1;min-width:160px;margin:0" placeholder="اسم الفئة الجديدة" aria-label="اسم الفئة"><button type="button" class="btn btn-green" onclick="addCat()">إضافة فئة</button></div>
+  ${CATS.map((c,i)=>`<div class="adm-item" style="flex-wrap:wrap"><input class="fld" id="ci${i}" style="max-width:76px;margin:0;text-align:center" maxlength="4" value="${esc(CAT_ICON[c]||'')}" placeholder="📚" aria-label="أيقونة"><input class="fld" id="cn${i}" style="flex:1;min-width:150px;margin:0" value="${esc(c)}" aria-label="اسم الفئة"><small style="color:var(--mut)">${BOOKS.filter(b=>b.cat===c).length} كتب</small><button type="button" class="btn btn-out" style="padding:6px 14px" onclick="renCat(${i})">حفظ</button><button type="button" class="btn btn-out" style="padding:6px 14px;color:#B91C1C;border-color:#B91C1C" onclick="delCat(${i})">حذف</button></div>`).join('')}</div>`;
+}
+function addCat(){const n=$('#ncn').value.trim().slice(0,40),ic=$('#nci').value.trim();if(!n){toast('اكتب اسم الفئة');return}if(CATS.includes(n)){toast('الفئة موجودة مسبقاً');return}CATS.push(n);if(ic)CAT_ICON[n]=ic;saveCats();toast('تمت إضافة الفئة');render()}
+function renCat(i){const o=CATS[i],n=$('#cn'+i).value.trim().slice(0,40),ic=$('#ci'+i).value.trim();if(!n){toast('الاسم فارغ');return}if(n!==o&&CATS.includes(n)){toast('الاسم مستعمل');return}CATS[i]=n;delete CAT_ICON[o];if(ic)CAT_ICON[n]=ic;BOOKS=BOOKS.map(b=>b.cat===o?{...b,cat:n}:b);saveCats();saveBooks();toast('تم الحفظ');render()}
+function delCat(i){const c=CATS[i];if(BOOKS.some(b=>b.cat===c)){toast('انقل كتب هذه الفئة أو احذفها أولاً');return}if(CATS.length<=1){toast('يجب إبقاء فئة واحدة على الأقل');return}CATS.splice(i,1);delete CAT_ICON[c];saveCats();toast('تم حذف الفئة');render()}
+function importJson(inp){
+  const f=inp.files&&inp.files[0];if(!f)return;
+  if(f.size>3e6){toast('الملف كبير جداً (الحد 3 ميغابايت)');inp.value='';return}
+  const r=new FileReader();
+  r.onload=()=>{try{
+    const a=JSON.parse(r.result);if(!Array.isArray(a)||!a.length||a.length>2000)throw new Error('الملف يجب أن يحوي قائمة من 1 إلى 2000 كتاب');
+    const L=a.map(cleanBook),ids=new Set();L.forEach((b,i)=>{if(ids.has(b.id))throw new Error('معرّف مكرر: '+b.id);ids.add(b.id)});
+    BOOKS=L;BOOKS.forEach(b=>{if(!CATS.includes(b.cat))CATS.push(b.cat)});saveCats();saveBooks();toast('تم استيراد '+L.length+' كتاباً');render()
+  }catch(e){toast(e instanceof SyntaxError?'ملف JSON غير صالح':e.message)}inp.value=''};
+  r.readAsText(f)}
+
+let BUY={id:'',q:1};
+function buyCalc(){const b=find(BUY.id);if(!b)return{sub:0,ship:null,tot:0};const sub=b.price*BUY.q,f=shipFee(CUST.w,CUST.d),ship=f==null?null:(SHIP.free&&sub>=SHIP.free?0:f);return{sub,ship,tot:sub+(ship||0)}}
+function updBuy(){const c=buyCalc(),s=(i,t)=>{const e=$('#'+i);if(e)e.textContent=t};s('bq',BUY.q);s('bs',dzd(c.sub));s('bh',c.ship==null?'اختر الولاية':c.ship===0?'مجاني':dzd(c.ship));s('bt',dzd(c.tot))}
+function buyQ(d){const b=find(BUY.id);if(!b)return;const q=BUY.q+d;if(q<1)return;if(q>b.stock){toast('بلغت أقصى كمية متوفرة');return}BUY.q=q;updBuy()}
+function openBuy(id){
+  const b=find(id);if(!b||!b.stock)return;BUY={id,q:1};
+  let m=$('#buyModal');if(!m){m=document.createElement('div');m.className='modal';m.id='buyModal';m.setAttribute('role','dialog');m.setAttribute('aria-modal','true');m.setAttribute('aria-label','شراء سريع');m.onclick=e=>{if(e.target===m)closeBuy()};document.body.appendChild(m)}
+  m.innerHTML=`<div class="mbox" style="text-align:right;max-width:440px;max-height:92vh;overflow:auto">
+  <h3 style="text-align:center">⚡ شراء سريع</h3>
+  <div style="display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:14px;padding:10px 12px;background:var(--cream);border-radius:12px"><div><b>${esc(b.title)}</b><div style="font-size:12px;color:var(--mut)">${esc(b.author)} • ${dzd(b.price)}</div></div><div class="q"><button type="button" aria-label="إنقاص" onclick="buyQ(-1)">−</button><span id="bq">1</span><button type="button" aria-label="زيادة" onclick="buyQ(1)">+</button></div></div>
+  <input class="fld" id="bn" placeholder="الاسم الكامل *" aria-label="الاسم" autocomplete="name" value="${esc(CUST.n)}" oninput="setC('n',this.value)">
+  <input class="fld" id="bp" type="tel" autocomplete="tel" placeholder="رقم الهاتف (مثال: 0559771947) *" aria-label="الهاتف" value="${esc(CUST.p)}" oninput="setC('p',this.value)">
+  <select class="fld" id="bw" aria-label="الولاية" onchange="setC('w',this.value);updBuy()"><option value="">اختر الولاية *</option>${WILAYAS.map(w=>`<option value="${esc(w)}" ${CUST.w===w?'selected':''}>${esc(w)}</option>`).join('')}</select>
+  <select class="fld" id="bd2" aria-label="نوع التوصيل" onchange="setC('d',this.value);updBuy()"><option value="إلى المنزل" ${CUST.d==='إلى المنزل'?'selected':''}>التوصيل إلى المنزل</option><option value="إلى مكتب التوصيل" ${CUST.d!=='إلى المنزل'?'selected':''}>التوصيل إلى مكتب التوصيل</option></select>
+  
+  <div style="font-size:14px;margin-bottom:12px"><div class="r" style="display:flex;justify-content:space-between;padding:6px 0"><span>سعر الكتاب</span><span id="bs"></span></div><div class="r" style="display:flex;justify-content:space-between;padding:6px 0"><span>التوصيل (تقديري)</span><span id="bh"></span></div><div style="display:flex;justify-content:space-between;padding:8px 0;border-top:1px solid var(--bdr);font-weight:800;color:var(--g);font-size:17px"><span>الإجمالي</span><span id="bt"></span></div></div>
+  <input class="fld" placeholder="البلدية والعنوان المختصر (مطلوب للتوصيل إلى المنزل)" aria-label="العنوان" autocomplete="street-address" value="${esc(CUST.a||'')}" oninput="setC('a',this.value)">
+  <label style="display:flex;gap:8px;align-items:center;font-size:12px;margin-bottom:10px"><input type="checkbox" ${REM?'checked':''} onchange="setRem(this.checked)"> تذكّر بياناتي على هذا الجهاز لطلبي القادم</label>
+  <p style="font-size:12px;color:var(--mut);margin-bottom:14px">الدفع عند الاستلام، ويُؤكَّد الطلب والتوصيل عبر واتساب.</p>
+  <div style="display:flex;gap:10px"><button type="button" class="btn btn-gold" style="flex:1" onclick="buyOrder()">${wasvg}تأكيد الشراء عبر واتساب</button><button type="button" class="btn btn-out" onclick="closeBuy()">إلغاء</button></div></div>`;
+  m.classList.add('open');updBuy();
+}
+function closeBuy(){const m=$('#buyModal');if(m)m.classList.remove('open')}
+function buyOrder(){
+  const b=find(BUY.id);if(!b)return;const{n,p,w,d,a}=CUST;
+  if(!n.trim()||!p.trim()||!w){toast('يرجى إدخال الاسم والهاتف والولاية');return}
+  if(!validPhone(p)){toast('رقم الهاتف غير صحيح');return}
+  if(d==='إلى المنزل'&&!String(a||'').trim()){toast('اكتب البلدية والعنوان للتوصيل إلى المنزل');return}
+  const c=buyCalc(),ref='HN-'+Date.now().toString(36).toUpperCase().slice(-6);
+  const m=`السلام عليكم، أود شراء الكتاب التالي من ${STORE.name}:\nرقم الطلب: ${ref}\n\n• ${b.title} (${b.author}) × ${BUY.q} = ${dzd(c.sub)}\nالتوصيل (${d}، تقديري): ${c.ship===0?'مجاني':dzd(c.ship)}\nالإجمالي: ${dzd(c.tot)}\nالدفع: عند الاستلام\n\nالاسم: ${n.trim()}\nالهاتف: ${p.trim()}\nالولاية: ${w}${String(a||'').trim()?'\nالعنوان: '+String(a).trim():''}`;
+  window.open(wa(m),'_blank','noopener');closeBuy();toast('تم فتح واتساب لتأكيد الطلب');
+}
+
+function render(){
+  try{
+    syncAdminUI();
+    const h=location.hash.slice(1)||'/',[path,qs]=h.split('?'),p=new URLSearchParams(qs||''),seg=path.split('/');
+    document.title=`${STORE.name} للكتاب الديني | مصدر موثوق لطلب العلم والهدى`;
+    let html;
+    if(seg[1]==='catalogue')html=catalogue(p);
+    else if(seg[1]==='book')html=detail(decodeURIComponent(seg[2]||''));
+    else if(seg[1]==='cart')html=cartPage();
+    else if(seg[1]==='request')html=request(p);
+    else if(seg[1]==='admin')html=adminPage();
+    else if(seg[1]==='wishlist')html=wishPage();
+    else if(seg[1]==='info')html=infoPage(seg[2]);
+    else html=home();
+    if(seg[1]!=='book'){setMeta(DEF_DESC);setLD(orgLD())}
+    app.innerHTML=html;
+    if(seg[1]==='catalogue'){filt();$('#q').oninput=e=>{F.q=e.target.value;filt()};$('#so').onchange=e=>{F.sort=e.target.value;filt()}}
+    buildNav();if(seg[1]==='cart')updSum();
+  }catch(err){
+    app.innerHTML=`<div class="w pg" style="text-align:center"><h2>حدث خطأ أثناء العرض</h2><p style="margin:12px 0;color:var(--mut)">${esc(err.message||err)}</p><button class="btn btn-green" onclick="location.hash='#/';render()">إعادة التحميل</button></div>`;
+  }
+}
+
+let last='';
+window.addEventListener('hashchange',()=>{const k=location.hash.split('?')[0];render();if(k!==last)window.scrollTo(0,0);last=k});
+$('#fn').textContent=STORE.name;
+$('#fp').textContent=STORE.phone;
+$('#fe').textContent=STORE.email;
+$('#fw').textContent='+'+STORE.whatsapp;
+const gen=u=>!u||/^https:\/\/(www\.)?(instagram|facebook)\.com\/?$/.test(u);
+$('#ig').href=STORE.instagram;$('#fb').href=STORE.facebook;if(gen(STORE.instagram))$('#ig').hidden=true;if(gen(STORE.facebook))$('#fb').hidden=true;
+if(!STORE.email)$('#fe').closest('li').hidden=true;
+$('#cr').textContent=`© ${new Date().getFullYear()} ${STORE.name}. جميع الحقوق محفوظة.`;
+save();
+render();
+</script>
+</body>
+</html>
