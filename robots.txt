@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://abdoupiksti.github.io/MAKTABAT-EL-HOUDA-WE-NOUR/sitemap.xml
